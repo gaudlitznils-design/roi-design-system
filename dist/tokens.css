@@ -92,6 +92,7 @@
   --band-pattern: radial-gradient(rgb(0 0 0 / 0.17) 1.5px, transparent 1.7px);
   --hero-rays: repeating-conic-gradient(at 30%, rgb(0 0 0 / 0.07) 0deg 5deg, transparent 5deg 14deg);
   --show-illustration: block;
+  --layout-hero-columns: minmax(0, 1.55fr) minmax(0, 1fr);
   --tilt-figure: -1.2deg;
   --tilt-teaser: 0.8deg;
 }
@@ -156,6 +157,7 @@
   --band-pattern: none;
   --hero-rays: none;
   --show-illustration: none;
+  --layout-hero-columns: minmax(0, 1fr);
   --tilt-figure: 0deg;
   --tilt-teaser: 0deg;
 }
@@ -332,7 +334,7 @@
   --focus-ring: var(--red);
   --link: var(--red);
   --yellow: #d6bb76;
-  --yellow-soft: #29230f;
+  --yellow-soft: #24211a;
   --yellow-ink: #e8d29b;
   --on-yellow: #141a20;
   --blue: #9db6cd;

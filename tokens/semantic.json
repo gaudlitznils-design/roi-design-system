@@ -1834,6 +1834,19 @@
         }
       }
     },
+    "layout-hero-columns": {
+      "$type": "string",
+      "$value": "minmax(0, 1.55fr) minmax(0, 1fr)",
+      "$description": "NEU. Spalten des Startbereichs mit Titelbild. business: eine Spalte, weil das Bild ausgeblendet ist.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "minmax(0, 1.55fr) minmax(0, 1fr)",
+            "business": "minmax(0, 1fr)"
+          }
+        }
+      }
+    },
     "tilt-figure": {
       "$type": "string",
       "$value": "-1.2deg",

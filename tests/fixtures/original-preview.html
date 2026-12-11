@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Original-Vorschau</title>
+<script>document.documentElement.dataset.theme = new URLSearchParams(location.search).get('theme') === 'dark' ? 'dark' : 'light';</script>
+<link rel="stylesheet" href="./original-tokens.css">
+<style>
+@font-face { font-family: Boogaloo; font-style: normal; font-display: swap; font-weight: 400; src: url(/source/design-system/fonts/boogaloo-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: Inter; font-style: normal; font-display: swap; font-weight: 400; src: url(/source/design-system/fonts/inter-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: Inter; font-style: normal; font-display: swap; font-weight: 500; src: url(/source/design-system/fonts/inter-latin-500-normal.woff2) format("woff2"); }
+@font-face { font-family: Inter; font-style: normal; font-display: swap; font-weight: 600; src: url(/source/design-system/fonts/inter-latin-600-normal.woff2) format("woff2"); }
+@font-face { font-family: Inter; font-style: normal; font-display: swap; font-weight: 700; src: url(/source/design-system/fonts/inter-latin-700-normal.woff2) format("woff2"); }
+</style>
+<link rel="stylesheet" href="/source/design-system/components/bundle.css">
+<script src="/node_modules/react/umd/react.production.min.js"></script>
+<script src="/node_modules/react-dom/umd/react-dom.production.min.js"></script>
+<script src="/source/design-system/components/bundle.js"></script>
+</head>
+<body>
+<script>
+  // Lädt die unveränderte preview.html des Originals und führt sie mit dem Original-bundle aus.
+  (async function () {
+    var c = new URLSearchParams(location.search).get('c');
+    var html = await (await fetch('/source/design-system/components/' + c + '/preview.html')).text();
+    var doc = new DOMParser().parseFromString(html, 'text/html');
+    doc.head.querySelectorAll('style').forEach(function (s) { document.head.appendChild(s.cloneNode(true)); });
+    var scripts = [].slice.call(doc.body.querySelectorAll('script'));
+    scripts.forEach(function (s) { s.remove(); });
+    document.body.insertAdjacentHTML('afterbegin', doc.body.innerHTML);
+    scripts.forEach(function (s) { new Function(s.textContent)(); });
+    document.body.dataset.ready = 'true';
+  })();
+</script>
+</body>
+</html>

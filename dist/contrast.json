@@ -1120,7 +1120,7 @@
     "theme": "dark",
     "fg": "ink",
     "bg": "yellow-soft",
-    "ratio": 13.05,
+    "ratio": 13.39,
     "min": 4.5,
     "what": "Text"
   },
@@ -1183,7 +1183,7 @@
     "theme": "dark",
     "fg": "ink-muted",
     "bg": "yellow-soft",
-    "ratio": 6.95,
+    "ratio": 7.14,
     "min": 4.5,
     "what": "Text"
   },
@@ -1300,7 +1300,7 @@
     "theme": "dark",
     "fg": "yellow-ink",
     "bg": "yellow-soft",
-    "ratio": 10.53,
+    "ratio": 10.8,
     "min": 4.5,
     "what": "Text"
   },
@@ -1318,7 +1318,7 @@
     "theme": "dark",
     "fg": "band-yellow-ink",
     "bg": "band-yellow-bg",
-    "ratio": 13.05,
+    "ratio": 13.39,
     "min": 4.5,
     "what": "Text"
   },
@@ -1354,7 +1354,7 @@
     "theme": "dark",
     "fg": "line-strong",
     "bg": "yellow-soft",
-    "ratio": 3.72,
+    "ratio": 3.82,
     "min": 3,
     "what": "Rahmen"
   },
@@ -1390,7 +1390,7 @@
     "theme": "dark",
     "fg": "band-yellow-line",
     "bg": "band-yellow-bg",
-    "ratio": 3.72,
+    "ratio": 3.82,
     "min": 3,
     "what": "Rahmen"
   },
@@ -1417,7 +1417,7 @@
     "theme": "dark",
     "fg": "band-yellow-focus",
     "bg": "band-yellow-bg",
-    "ratio": 7.51,
+    "ratio": 7.71,
     "min": 3,
     "what": "Fokus"
   },

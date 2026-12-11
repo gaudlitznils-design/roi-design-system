@@ -340,7 +340,7 @@
           "name": "palette/gold/950",
           "type": "COLOR",
           "values": {
-            "Wert": "#29230f"
+            "Wert": "#24211a"
           }
         },
         {
@@ -2399,6 +2399,15 @@
           "values": {
             "ux": "block",
             "business": "none"
+          }
+        },
+        {
+          "name": "effect/layout-hero-columns",
+          "type": "STRING",
+          "description": "NEU. Spalten des Startbereichs mit Titelbild. business: eine Spalte, weil das Bild ausgeblendet ist.",
+          "values": {
+            "ux": "minmax(0, 1.55fr) minmax(0, 1fr)",
+            "business": "minmax(0, 1fr)"
           }
         },
         {
