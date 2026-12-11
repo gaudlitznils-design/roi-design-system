@@ -27,4 +27,15 @@ new MutationObserver(() => {
   if (t && t !== known) setState({ theme: t });
 }).observe(html, { attributes: true, attributeFilter: ['data-theme'] });
 
+// Barrierefreiheit: Die Sprachknöpfe zeigen „DE“/„EN“, heißen aber „Deutsch“/„English“.
+// Der sichtbare Text gehört in den zugänglichen Namen (WCAG 2.5.3); Optik und Texte bleiben gleich.
+const fixLangNames = () => {
+  for (const b of document.querySelectorAll('#root button[aria-label]')) {
+    const text = b.textContent.trim();
+    const label = b.getAttribute('aria-label');
+    if (text && text.length <= 3 && !new RegExp(`^${text}\\b`, 'i').test(label)) b.setAttribute('aria-label', `${text} – ${label}`);
+  }
+};
+new MutationObserver(fixLangNames).observe(document.getElementById('root'), { subtree: true, childList: true, attributes: true, attributeFilter: ['aria-label'] });
+
 import('./app.js');
