@@ -2,6 +2,7 @@
    Schatten, Rahmenstärken, Radien oder Schriftgrößen. Der Stil (ux | business) wechselt nur über Tokens. */
 body { margin: 0; font-family: var(--font-sans); font-size: var(--fs-body); line-height: var(--lh-body); background: var(--surface); color: var(--ink); }
 
+/* Zustände lassen sich für die Doku mit .is-hover, .is-active und .is-focus erzwingen. */
 /* Kontextfarben: Kontur, Rahmen von Bedienelementen, Schatten und Fokus folgen dem Theme;
    auf Bändern übernimmt die Fläche. [data-style] und [data-theme] lösen sie in Teilbäumen neu auf. */
 :root, [data-theme], [data-style] { --line-c: var(--contour); --ctl-c: var(--control-border); --pop-c: var(--shadow-color); --focus-c: var(--focus-ring); }
@@ -10,35 +11,36 @@ body { margin: 0; font-family: var(--font-sans); font-size: var(--fs-body); line
 .rx-col { display: flex; flex-direction: column; gap: var(--space-2); padding: var(--space-5); max-width: 440px; }
 .rx-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--space-6); padding: var(--space-5); }
 .rx-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-:focus-visible { outline: var(--focus-width) solid var(--focus-c); outline-offset: var(--focus-offset); }
+:focus-visible, .is-focus { outline: var(--focus-width) solid var(--focus-c); outline-offset: var(--focus-offset); }
 
 /* Button: primary = Interaktionsfarbe (höchstens einmal pro Ansicht), secondary = neutral. */
 .rx-btn { font: inherit; font-size: var(--fs-ui); font-weight: 700; min-height: var(--touch-min); padding: 0 18px; display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
   border-radius: var(--radius-m); border: var(--border-width-control) solid var(--ctl-c); box-shadow: var(--shadow-control) var(--pop-c); cursor: pointer; text-decoration: none; transition: transform .08s, box-shadow .08s; }
 .rx-btn-lg { min-height: 52px; padding: 0 24px; font-size: var(--fs-body); box-shadow: var(--shadow-control-lg) var(--pop-c); }
 .rx-btn-primary { background: var(--red); color: var(--on-red); border-color: var(--button-primary-border, var(--ctl-c)); }
-.rx-btn-primary:hover { background: var(--red-hover); }
+.rx-btn-primary:hover, .rx-btn-primary.is-hover { background: var(--red-hover); }
 .rx-btn-secondary { background: var(--surface-raised); color: var(--ink); }
-.rx-btn-secondary:hover { background: var(--button-secondary-hover-bg); color: var(--button-secondary-hover-ink); }
-.rx-btn:hover { transform: translate(var(--hover-lift), var(--hover-lift)); box-shadow: var(--shadow-control-hover) var(--pop-c); }
-.rx-btn:active { transform: translate(var(--press-shift), var(--press-shift)); box-shadow: var(--shadow-control-active) var(--pop-c); }
+.rx-btn-secondary:hover, .rx-btn-secondary.is-hover { background: var(--button-secondary-hover-bg); color: var(--button-secondary-hover-ink); }
+.rx-btn:hover, .rx-btn.is-hover { transform: translate(var(--hover-lift), var(--hover-lift)); box-shadow: var(--shadow-control-hover) var(--pop-c); }
+.rx-btn:active, .rx-btn.is-active { transform: translate(var(--press-shift), var(--press-shift)); box-shadow: var(--shadow-control-active) var(--pop-c); }
 .rx-btn:disabled { background: var(--surface-sunk); border-color: var(--line-strong); color: var(--ink-muted); box-shadow: none; transform: none; cursor: not-allowed; }
 
 .rx-link { color: var(--link); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
-.rx-link:hover { color: var(--red-hover); text-decoration-thickness: 2.5px; }
+.rx-link:hover, .rx-link.is-hover { color: var(--red-hover); text-decoration-thickness: 2.5px; }
 
 /* Chip: neutral, damit er nicht mit dem Haupt-Button konkurriert. */
 .rx-chip { font: inherit; font-size: var(--fs-ui); font-weight: 600; min-height: var(--touch-min); padding: 0 16px; display: inline-flex; align-items: center; gap: var(--space-2);
   border-radius: var(--radius-pill); border: var(--border-width-control) solid var(--ctl-c); background: var(--surface-raised); color: var(--ink); cursor: pointer; }
-.rx-chip:hover { background: var(--surface-sunk); }
+.rx-chip:hover, .rx-chip.is-hover { background: var(--surface-sunk); }
 .rx-chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--on-ink); }
+.rx-chip:disabled, .rx-card:disabled { background: var(--surface-sunk); border-color: var(--line-strong); color: var(--ink-muted); cursor: not-allowed; }
 .rx-chip-item { position: relative; display: inline-flex; align-items: center; gap: 2px; }
 
 /* SelectCard: neutral; KPI-Karten mit Info-Icon vor dem Radio. */
 .rx-card-item { position: relative; display: block; }
 .rx-card { font: inherit; width: 100%; min-height: 60px; padding: 14px 16px; text-align: left; display: flex; align-items: center; justify-content: space-between; gap: var(--space-3);
   border-radius: var(--radius-m); border: var(--border-width-control) solid var(--line-strong); background: var(--surface-raised); color: var(--ink); cursor: pointer; }
-.rx-card:hover { border-color: var(--ink); }
+.rx-card:hover, .rx-card.is-hover { border-color: var(--ink); }
 .rx-card[aria-pressed="true"] { background: var(--surface-sunk); border-color: var(--ink); box-shadow: var(--shadow-selected) var(--pop-c); }
 .rx-card-item.has-info .rx-card { padding-right: 96px; }
 .rx-card-item.has-info .rx-radio { position: absolute; right: 14px; }
@@ -91,7 +93,7 @@ body { margin: 0; font-family: var(--font-sans); font-size: var(--fs-body); line
 /* TopicCard: Karte mit Kontur und Schatten; Hover hebt an (nur im Stil ux). */
 .rx-topic { display: flex; flex-direction: column; gap: 10px; padding: var(--space-6); border-radius: var(--radius-l); color: var(--ink); text-decoration: none; background: var(--surface-raised);
   border: var(--contour-width) solid var(--line-c); box-shadow: var(--shadow-card) var(--pop-c); transition: transform .1s, box-shadow .1s; }
-.rx-topic:hover { transform: translate(var(--hover-lift-card), var(--hover-lift-card)); box-shadow: var(--shadow-card-hover) var(--pop-c); }
+.rx-topic:hover, .rx-topic.is-hover { transform: translate(var(--hover-lift-card), var(--hover-lift-card)); box-shadow: var(--shadow-card-hover) var(--pop-c); }
 .rx-topic-title { font-family: var(--font-display); font-weight: var(--fw-display-s); font-size: var(--fs-display-s); line-height: var(--lh-display-s); letter-spacing: var(--ls-display); }
 .rx-topic-text { font-size: var(--fs-ui); color: var(--ink-muted); }
 .rx-topic-foot { margin-top: auto; display: flex; justify-content: space-between; align-items: center; color: var(--link); }

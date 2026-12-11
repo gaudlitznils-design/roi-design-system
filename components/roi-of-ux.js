@@ -84,7 +84,7 @@ function Chain(p) {
 function Notice(p) { return h('div', { className: 'rx-notice', role: p.role }, Info20(), h('p', { className: 'rx-notice-title' }, p.title)); }
 
 function TopicCard(p) {
-  return h('a', { className: 'rx-topic', href: p.href || '#' },
+  return h('a', { className: cx('rx-topic', p.className), href: p.href || '#' },
     h('span', { className: 'rx-topic-title' }, p.title),
     h('span', { className: 'rx-topic-text' }, p.text),
     h('span', { className: 'rx-topic-foot' }, p.soon ? Badge({ tone: 'highlight', children: 'Bald' }) : h('span'), Arrow()));
@@ -92,7 +92,7 @@ function TopicCard(p) {
 
 /** Vollflächiges Band in Gelb oder Blau mit Rasterpunkten. */
 function Band(p) {
-  return h('section', { className: cx('rx-band', 'rx-band-' + (p.tone || 'yellow')) },
+  return h('section', { className: cx('rx-band', 'rx-band-' + (p.tone || 'yellow'), p.className) },
     p.title ? h('h2', { className: 'rx-band-title' }, p.title) : null, p.text ? h('p', { className: 'rx-band-text' }, p.text) : null, p.children);
 }
 
