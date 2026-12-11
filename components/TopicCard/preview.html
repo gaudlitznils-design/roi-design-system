@@ -1,0 +1,15 @@
+<!-- @dsCard group="Inhalt" height=240 -->
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"><title>Vorschau</title></head>
+<body>
+<div id="root" class="rx-grid"></div>
+<script>
+  var R = window.RoiOfUx, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h(R.TopicCard, { title: 'Business-KPIs erklärt', text: 'BWL-Grundlagen und gängige Kennzahlen.', soon: true }),
+    h(R.TopicCard, { title: 'Wirkungshebel-Finder', text: 'Von der Designidee zum Business-Argument.' })
+  ));
+</script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+<!-- @dsCard group="Aktionen" height=100 -->
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"><title>Vorschau</title></head>
+<body>
+<div id="root" class="rx-row"></div>
+<script>
+  var R = window.RoiOfUx, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h(R.Button, { variant: 'primary', size: 'lg' }, 'Wirkungshebel-Finder starten'),
+    h(R.Button, null, 'Neu starten'),
+    h(R.Button, { variant: 'primary', disabled: true }, 'Weiter zu Wirkung')
+  ));
+</script>
+</body>
+</html>

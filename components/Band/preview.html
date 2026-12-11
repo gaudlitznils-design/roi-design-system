@@ -1,0 +1,15 @@
+<!-- @dsCard group="Inhalt" height=300 -->
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"><title>Vorschau</title></head>
+<body>
+<div id="root" class="rx-col"></div>
+<script>
+  var R = window.RoiOfUx, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h(R.Band, { tone: 'yellow', title: 'Gutes Design zahlt sich aus.', text: 'Sag es so, dass das Management zuhört.' }, h(R.Button, { variant: 'primary' }, 'Finder starten')),
+    h(R.Band, { tone: 'blue', title: 'Wirkungshebel-Finder', text: 'Von der Designidee zum Business-Argument.' }, h(R.Button, { variant: 'primary' }, 'Ausprobieren'))
+  ));
+</script>
+</body>
+</html>

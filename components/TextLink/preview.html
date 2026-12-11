@@ -1,0 +1,14 @@
+<!-- @dsCard group="Aktionen" height=72 -->
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"><title>Vorschau</title></head>
+<body>
+<div id="root" class="rx-row"></div>
+<script>
+  var R = window.RoiOfUx, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h('p', { style: { margin: 0, maxWidth: 520 } }, 'Mehr dazu in der ', h(R.TextLink, { href: '#' }, 'Datenschutzerklärung'), '.')
+  ));
+</script>
+</body>
+</html>
