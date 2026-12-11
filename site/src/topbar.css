@@ -31,7 +31,7 @@
   .ds-top-bar { min-height: 0; padding-block: var(--space-3); }
   .ds-brand-sub { display: none; }
   .ds-nav-inner { flex-direction: column; gap: 0; padding-block: var(--space-2); }
-  .ds-nav ul { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 2px; }
+  .ds-nav ul { flex-wrap: nowrap; overflow-x: auto; min-width: 0; max-width: 100%; padding-bottom: 2px; }
   .ds-nav-link { min-height: 40px; }
 }
 

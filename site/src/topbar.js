@@ -92,5 +92,11 @@ export function mountTopbar({ current, base = '' }) {
 
   const mount = document.getElementById('ds-top') || document.body;
   mount.replaceChildren(skip, header);
+  // Mobil scrollt die Navigationszeile waagerecht: den aktiven Eintrag sichtbar machen.
+  const active = nav.querySelector('[aria-current="page"]');
+  if (active) {
+    const list = active.closest('ul');
+    if (list.scrollWidth > list.clientWidth) list.scrollLeft = active.offsetLeft - list.offsetLeft - (list.clientWidth - active.offsetWidth) / 2;
+  }
   return header;
 }
