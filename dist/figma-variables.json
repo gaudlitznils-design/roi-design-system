@@ -1,0 +1,3019 @@
+{
+  "$description": "Figma-Variablen, 1:1 aus tokens/ abgeleitet. Sammlung „Stil“ (Modi ux, business) trägt alles, was vom Stil abhängt, und für Farben je eine Variable pro Farbmodus. Sammlung „Farbmodus“ (Modi light, dark) verweist auf diese Stil-Variablen. So ergibt jede Kombination aus Stil-Modus und Farbmodus-Modus den richtigen Wert.",
+  "collections": [
+    {
+      "name": "Primitive",
+      "modes": [
+        "Wert"
+      ],
+      "variables": [
+        {
+          "name": "palette/pop-red/50",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#ffefef"
+          }
+        },
+        {
+          "name": "palette/pop-red/200",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#ff8f91"
+          }
+        },
+        {
+          "name": "palette/pop-red/300",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#ff6b6e"
+          }
+        },
+        {
+          "name": "palette/pop-red/600",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#d50007"
+          }
+        },
+        {
+          "name": "palette/pop-red/700",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#b00006"
+          }
+        },
+        {
+          "name": "palette/pop-red/950",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#3a1416"
+          }
+        },
+        {
+          "name": "palette/pop-yellow/50",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#fffae6"
+          }
+        },
+        {
+          "name": "palette/pop-yellow/200",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#ffd84d"
+          }
+        },
+        {
+          "name": "palette/pop-yellow/400",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#fdc800"
+          }
+        },
+        {
+          "name": "palette/pop-yellow/800",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#6b5300"
+          }
+        },
+        {
+          "name": "palette/pop-yellow/950",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#352b05"
+          }
+        },
+        {
+          "name": "palette/pop-blue/50",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#ecf4ff"
+          }
+        },
+        {
+          "name": "palette/pop-blue/300",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#7eb0ff"
+          }
+        },
+        {
+          "name": "palette/pop-blue/700",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#0053bd"
+          }
+        },
+        {
+          "name": "palette/pop-blue/950",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#10233f"
+          }
+        },
+        {
+          "name": "palette/gray/0",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#ffffff"
+          }
+        },
+        {
+          "name": "palette/gray/50",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#f5f6f8"
+          }
+        },
+        {
+          "name": "palette/gray/100",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#eef0f4"
+          }
+        },
+        {
+          "name": "palette/gray/200",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#e3e5ea"
+          }
+        },
+        {
+          "name": "palette/gray/400",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#a6acb8"
+          }
+        },
+        {
+          "name": "palette/gray/500",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#868c98"
+          }
+        },
+        {
+          "name": "palette/gray/550",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#737a88"
+          }
+        },
+        {
+          "name": "palette/gray/650",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#5a6070"
+          }
+        },
+        {
+          "name": "palette/gray/850",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#2c313a"
+          }
+        },
+        {
+          "name": "palette/gray/900",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#17191e"
+          }
+        },
+        {
+          "name": "palette/gray/920",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#1b1e24"
+          }
+        },
+        {
+          "name": "palette/gray/950",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#121418"
+          }
+        },
+        {
+          "name": "palette/gray/975",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#0e1013"
+          }
+        },
+        {
+          "name": "palette/green/50",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#e5f3ea"
+          }
+        },
+        {
+          "name": "palette/green/200",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#94dbb2"
+          }
+        },
+        {
+          "name": "palette/green/800",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#1b5e38"
+          }
+        },
+        {
+          "name": "palette/green/950",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#12301f"
+          }
+        },
+        {
+          "name": "palette/amber/50",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#fff1dd"
+          }
+        },
+        {
+          "name": "palette/amber/200",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#f4c978"
+          }
+        },
+        {
+          "name": "palette/amber/800",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#7a3e00"
+          }
+        },
+        {
+          "name": "palette/amber/950",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#3a2a10"
+          }
+        },
+        {
+          "name": "palette/petrol/50",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#e7f2f4"
+          }
+        },
+        {
+          "name": "palette/petrol/200",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#92d2dd"
+          }
+        },
+        {
+          "name": "palette/petrol/300",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#6cc0cf"
+          }
+        },
+        {
+          "name": "palette/petrol/700",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#0b5c6e"
+          }
+        },
+        {
+          "name": "palette/petrol/800",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#08475a"
+          }
+        },
+        {
+          "name": "palette/petrol/950",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#10292f"
+          }
+        },
+        {
+          "name": "palette/gold/50",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#faf5e7"
+          }
+        },
+        {
+          "name": "palette/gold/200",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#e8d29b"
+          }
+        },
+        {
+          "name": "palette/gold/300",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#e6d29e"
+          }
+        },
+        {
+          "name": "palette/gold/400",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#d6bb76"
+          }
+        },
+        {
+          "name": "palette/gold/800",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#6a5318"
+          }
+        },
+        {
+          "name": "palette/gold/950",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#29230f"
+          }
+        },
+        {
+          "name": "palette/steel/50",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#edf2f7"
+          }
+        },
+        {
+          "name": "palette/steel/300",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#9db6cd"
+          }
+        },
+        {
+          "name": "palette/steel/600",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#3d5a75"
+          }
+        },
+        {
+          "name": "palette/steel/950",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#132130"
+          }
+        },
+        {
+          "name": "palette/slate/0",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#ffffff"
+          }
+        },
+        {
+          "name": "palette/slate/50",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#f4f6f8"
+          }
+        },
+        {
+          "name": "palette/slate/100",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#e6ebf0"
+          }
+        },
+        {
+          "name": "palette/slate/200",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#dde3e9"
+          }
+        },
+        {
+          "name": "palette/slate/400",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#a3aebb"
+          }
+        },
+        {
+          "name": "palette/slate/500",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#7a8796"
+          }
+        },
+        {
+          "name": "palette/slate/550",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#6f7d8c"
+          }
+        },
+        {
+          "name": "palette/slate/650",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#4f5d6d"
+          }
+        },
+        {
+          "name": "palette/slate/850",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#283440"
+          }
+        },
+        {
+          "name": "palette/slate/900",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#152232"
+          }
+        },
+        {
+          "name": "palette/slate/920",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#16202a"
+          }
+        },
+        {
+          "name": "palette/slate/925",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#141a20"
+          }
+        },
+        {
+          "name": "palette/slate/950",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#0f161d"
+          }
+        },
+        {
+          "name": "palette/slate/975",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#0b1116"
+          }
+        },
+        {
+          "name": "palette/slate/990",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#0b141a"
+          }
+        },
+        {
+          "name": "palette/b-green/50",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#e6f1eb"
+          }
+        },
+        {
+          "name": "palette/b-green/200",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#91d2ae"
+          }
+        },
+        {
+          "name": "palette/b-green/800",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#1e5e3f"
+          }
+        },
+        {
+          "name": "palette/b-green/950",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#11291c"
+          }
+        },
+        {
+          "name": "palette/b-amber/50",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#faf0df"
+          }
+        },
+        {
+          "name": "palette/b-amber/200",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#e8c07c"
+          }
+        },
+        {
+          "name": "palette/b-amber/800",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#7a490d"
+          }
+        },
+        {
+          "name": "palette/b-amber/950",
+          "type": "COLOR",
+          "values": {
+            "Wert": "#2d2311"
+          }
+        },
+        {
+          "name": "palette/alpha/shadow-light",
+          "type": "COLOR",
+          "values": {
+            "Wert": "rgb(16 24 40 / 0.12)"
+          }
+        },
+        {
+          "name": "palette/alpha/shadow-dark",
+          "type": "COLOR",
+          "values": {
+            "Wert": "rgb(0 0 0 / 0.45)"
+          }
+        },
+        {
+          "name": "palette/alpha/dot",
+          "type": "COLOR",
+          "values": {
+            "Wert": "rgb(0 0 0 / 0.17)"
+          }
+        },
+        {
+          "name": "palette/alpha/ray",
+          "type": "COLOR",
+          "values": {
+            "Wert": "rgb(0 0 0 / 0.07)"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Stil",
+      "modes": [
+        "ux",
+        "business"
+      ],
+      "variables": [
+        {
+          "name": "color/surface/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/gray/0"
+            },
+            "business": {
+              "alias": "Primitive:palette/slate/0"
+            }
+          }
+        },
+        {
+          "name": "color/surface/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/gray/950"
+            },
+            "business": {
+              "alias": "Primitive:palette/slate/950"
+            }
+          }
+        },
+        {
+          "name": "color/surface-raised/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/gray/0"
+            },
+            "business": {
+              "alias": "Primitive:palette/slate/0"
+            }
+          }
+        },
+        {
+          "name": "color/surface-raised/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/gray/920"
+            },
+            "business": {
+              "alias": "Primitive:palette/slate/920"
+            }
+          }
+        },
+        {
+          "name": "color/surface-sunk/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/gray/50"
+            },
+            "business": {
+              "alias": "Primitive:palette/slate/50"
+            }
+          }
+        },
+        {
+          "name": "color/surface-sunk/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/gray/975"
+            },
+            "business": {
+              "alias": "Primitive:palette/slate/975"
+            }
+          }
+        },
+        {
+          "name": "color/line/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/gray/200"
+            },
+            "business": {
+              "alias": "Primitive:palette/slate/200"
+            }
+          }
+        },
+        {
+          "name": "color/line/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/gray/850"
+            },
+            "business": {
+              "alias": "Primitive:palette/slate/850"
+            }
+          }
+        },
+        {
+          "name": "color/line-strong/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/gray/500"
+            },
+            "business": {
+              "alias": "Primitive:palette/slate/500"
+            }
+          }
+        },
+        {
+          "name": "color/line-strong/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/gray/550"
+            },
+            "business": {
+              "alias": "Primitive:palette/slate/550"
+            }
+          }
+        },
+        {
+          "name": "color/ink/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/gray/900"
+            },
+            "business": {
+              "alias": "Primitive:palette/slate/900"
+            }
+          }
+        },
+        {
+          "name": "color/ink/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/gray/100"
+            },
+            "business": {
+              "alias": "Primitive:palette/slate/100"
+            }
+          }
+        },
+        {
+          "name": "color/ink-muted/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/gray/650"
+            },
+            "business": {
+              "alias": "Primitive:palette/slate/650"
+            }
+          }
+        },
+        {
+          "name": "color/ink-muted/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/gray/400"
+            },
+            "business": {
+              "alias": "Primitive:palette/slate/400"
+            }
+          }
+        },
+        {
+          "name": "color/red/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/pop-red/600"
+            },
+            "business": {
+              "alias": "Primitive:palette/petrol/700"
+            }
+          }
+        },
+        {
+          "name": "color/red/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/pop-red/300"
+            },
+            "business": {
+              "alias": "Primitive:palette/petrol/300"
+            }
+          }
+        },
+        {
+          "name": "color/red-hover/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/pop-red/700"
+            },
+            "business": {
+              "alias": "Primitive:palette/petrol/800"
+            }
+          }
+        },
+        {
+          "name": "color/red-hover/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/pop-red/200"
+            },
+            "business": {
+              "alias": "Primitive:palette/petrol/200"
+            }
+          }
+        },
+        {
+          "name": "color/red-soft/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/pop-red/50"
+            },
+            "business": {
+              "alias": "Primitive:palette/petrol/50"
+            }
+          }
+        },
+        {
+          "name": "color/red-soft/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/pop-red/950"
+            },
+            "business": {
+              "alias": "Primitive:palette/petrol/950"
+            }
+          }
+        },
+        {
+          "name": "color/on-red/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/gray/0"
+            },
+            "business": {
+              "alias": "Primitive:palette/slate/0"
+            }
+          }
+        },
+        {
+          "name": "color/on-red/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/gray/950"
+            },
+            "business": {
+              "alias": "Primitive:palette/slate/990"
+            }
+          }
+        },
+        {
+          "name": "color/on-ink/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/surface"
+            },
+            "business": {
+              "alias": "Farbmodus:color/surface"
+            }
+          }
+        },
+        {
+          "name": "color/on-ink/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/surface"
+            },
+            "business": {
+              "alias": "Farbmodus:color/surface"
+            }
+          }
+        },
+        {
+          "name": "color/contour/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/ink"
+            },
+            "business": {
+              "alias": "Farbmodus:color/line"
+            }
+          }
+        },
+        {
+          "name": "color/contour/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/ink"
+            },
+            "business": {
+              "alias": "Farbmodus:color/line"
+            }
+          }
+        },
+        {
+          "name": "color/focus-ring/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/red"
+            },
+            "business": {
+              "alias": "Farbmodus:color/red"
+            }
+          }
+        },
+        {
+          "name": "color/focus-ring/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/red"
+            },
+            "business": {
+              "alias": "Farbmodus:color/red"
+            }
+          }
+        },
+        {
+          "name": "color/link/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/red"
+            },
+            "business": {
+              "alias": "Farbmodus:color/red"
+            }
+          }
+        },
+        {
+          "name": "color/link/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/red"
+            },
+            "business": {
+              "alias": "Farbmodus:color/red"
+            }
+          }
+        },
+        {
+          "name": "color/yellow/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/pop-yellow/400"
+            },
+            "business": {
+              "alias": "Primitive:palette/gold/300"
+            }
+          }
+        },
+        {
+          "name": "color/yellow/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/pop-yellow/400"
+            },
+            "business": {
+              "alias": "Primitive:palette/gold/400"
+            }
+          }
+        },
+        {
+          "name": "color/yellow-soft/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/pop-yellow/50"
+            },
+            "business": {
+              "alias": "Primitive:palette/gold/50"
+            }
+          }
+        },
+        {
+          "name": "color/yellow-soft/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/pop-yellow/950"
+            },
+            "business": {
+              "alias": "Primitive:palette/gold/950"
+            }
+          }
+        },
+        {
+          "name": "color/yellow-ink/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/pop-yellow/800"
+            },
+            "business": {
+              "alias": "Primitive:palette/gold/800"
+            }
+          }
+        },
+        {
+          "name": "color/yellow-ink/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/pop-yellow/200"
+            },
+            "business": {
+              "alias": "Primitive:palette/gold/200"
+            }
+          }
+        },
+        {
+          "name": "color/on-yellow/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/gray/900"
+            },
+            "business": {
+              "alias": "Primitive:palette/slate/900"
+            }
+          }
+        },
+        {
+          "name": "color/on-yellow/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/gray/950"
+            },
+            "business": {
+              "alias": "Primitive:palette/slate/925"
+            }
+          }
+        },
+        {
+          "name": "color/blue/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/pop-blue/700"
+            },
+            "business": {
+              "alias": "Primitive:palette/steel/600"
+            }
+          }
+        },
+        {
+          "name": "color/blue/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/pop-blue/300"
+            },
+            "business": {
+              "alias": "Primitive:palette/steel/300"
+            }
+          }
+        },
+        {
+          "name": "color/blue-soft/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/pop-blue/50"
+            },
+            "business": {
+              "alias": "Primitive:palette/steel/50"
+            }
+          }
+        },
+        {
+          "name": "color/blue-soft/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/pop-blue/950"
+            },
+            "business": {
+              "alias": "Primitive:palette/steel/950"
+            }
+          }
+        },
+        {
+          "name": "color/on-blue/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/gray/0"
+            },
+            "business": {
+              "alias": "Primitive:palette/slate/0"
+            }
+          }
+        },
+        {
+          "name": "color/on-blue/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/gray/950"
+            },
+            "business": {
+              "alias": "Primitive:palette/slate/950"
+            }
+          }
+        },
+        {
+          "name": "color/ok/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/green/800"
+            },
+            "business": {
+              "alias": "Primitive:palette/b-green/800"
+            }
+          }
+        },
+        {
+          "name": "color/ok/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/green/200"
+            },
+            "business": {
+              "alias": "Primitive:palette/b-green/200"
+            }
+          }
+        },
+        {
+          "name": "color/ok-soft/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/green/50"
+            },
+            "business": {
+              "alias": "Primitive:palette/b-green/50"
+            }
+          }
+        },
+        {
+          "name": "color/ok-soft/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/green/950"
+            },
+            "business": {
+              "alias": "Primitive:palette/b-green/950"
+            }
+          }
+        },
+        {
+          "name": "color/caution/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/amber/800"
+            },
+            "business": {
+              "alias": "Primitive:palette/b-amber/800"
+            }
+          }
+        },
+        {
+          "name": "color/caution/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/amber/200"
+            },
+            "business": {
+              "alias": "Primitive:palette/b-amber/200"
+            }
+          }
+        },
+        {
+          "name": "color/caution-soft/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/amber/50"
+            },
+            "business": {
+              "alias": "Primitive:palette/b-amber/50"
+            }
+          }
+        },
+        {
+          "name": "color/caution-soft/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Primitive:palette/amber/950"
+            },
+            "business": {
+              "alias": "Primitive:palette/b-amber/950"
+            }
+          }
+        },
+        {
+          "name": "color/control-border/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/contour"
+            },
+            "business": {
+              "alias": "Farbmodus:color/line-strong"
+            }
+          }
+        },
+        {
+          "name": "color/control-border/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/contour"
+            },
+            "business": {
+              "alias": "Farbmodus:color/line-strong"
+            }
+          }
+        },
+        {
+          "name": "color/shadow-color/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/contour"
+            },
+            "business": {
+              "alias": "Primitive:palette/alpha/shadow-light"
+            }
+          }
+        },
+        {
+          "name": "color/shadow-color/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/contour"
+            },
+            "business": {
+              "alias": "Primitive:palette/alpha/shadow-dark"
+            }
+          }
+        },
+        {
+          "name": "color/band-yellow-bg/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/yellow"
+            },
+            "business": {
+              "alias": "Farbmodus:color/yellow-soft"
+            }
+          }
+        },
+        {
+          "name": "color/band-yellow-bg/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/yellow"
+            },
+            "business": {
+              "alias": "Farbmodus:color/yellow-soft"
+            }
+          }
+        },
+        {
+          "name": "color/band-yellow-ink/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/on-yellow"
+            },
+            "business": {
+              "alias": "Farbmodus:color/ink"
+            }
+          }
+        },
+        {
+          "name": "color/band-yellow-ink/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/on-yellow"
+            },
+            "business": {
+              "alias": "Farbmodus:color/ink"
+            }
+          }
+        },
+        {
+          "name": "color/band-yellow-line/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/on-yellow"
+            },
+            "business": {
+              "alias": "Farbmodus:color/line-strong"
+            }
+          }
+        },
+        {
+          "name": "color/band-yellow-line/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/on-yellow"
+            },
+            "business": {
+              "alias": "Farbmodus:color/line-strong"
+            }
+          }
+        },
+        {
+          "name": "color/band-yellow-pop/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/on-yellow"
+            },
+            "business": {
+              "alias": "Farbmodus:color/shadow-color"
+            }
+          }
+        },
+        {
+          "name": "color/band-yellow-pop/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/on-yellow"
+            },
+            "business": {
+              "alias": "Farbmodus:color/shadow-color"
+            }
+          }
+        },
+        {
+          "name": "color/band-yellow-focus/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/on-yellow"
+            },
+            "business": {
+              "alias": "Farbmodus:color/focus-ring"
+            }
+          }
+        },
+        {
+          "name": "color/band-yellow-focus/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/on-yellow"
+            },
+            "business": {
+              "alias": "Farbmodus:color/focus-ring"
+            }
+          }
+        },
+        {
+          "name": "color/band-blue-bg/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/blue"
+            },
+            "business": {
+              "alias": "Farbmodus:color/blue-soft"
+            }
+          }
+        },
+        {
+          "name": "color/band-blue-bg/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/blue"
+            },
+            "business": {
+              "alias": "Farbmodus:color/blue-soft"
+            }
+          }
+        },
+        {
+          "name": "color/band-blue-ink/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/on-blue"
+            },
+            "business": {
+              "alias": "Farbmodus:color/ink"
+            }
+          }
+        },
+        {
+          "name": "color/band-blue-ink/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/on-blue"
+            },
+            "business": {
+              "alias": "Farbmodus:color/ink"
+            }
+          }
+        },
+        {
+          "name": "color/band-blue-line/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/on-blue"
+            },
+            "business": {
+              "alias": "Farbmodus:color/line-strong"
+            }
+          }
+        },
+        {
+          "name": "color/band-blue-line/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/on-blue"
+            },
+            "business": {
+              "alias": "Farbmodus:color/line-strong"
+            }
+          }
+        },
+        {
+          "name": "color/band-blue-pop/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/on-yellow"
+            },
+            "business": {
+              "alias": "Farbmodus:color/shadow-color"
+            }
+          }
+        },
+        {
+          "name": "color/band-blue-pop/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/on-yellow"
+            },
+            "business": {
+              "alias": "Farbmodus:color/shadow-color"
+            }
+          }
+        },
+        {
+          "name": "color/band-blue-focus/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/on-blue"
+            },
+            "business": {
+              "alias": "Farbmodus:color/focus-ring"
+            }
+          }
+        },
+        {
+          "name": "color/band-blue-focus/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/on-blue"
+            },
+            "business": {
+              "alias": "Farbmodus:color/focus-ring"
+            }
+          }
+        },
+        {
+          "name": "color/tip-border/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/on-yellow"
+            },
+            "business": {
+              "alias": "Farbmodus:color/blue"
+            }
+          }
+        },
+        {
+          "name": "color/tip-border/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/on-yellow"
+            },
+            "business": {
+              "alias": "Farbmodus:color/blue"
+            }
+          }
+        },
+        {
+          "name": "color/tip-shadow/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/on-yellow"
+            },
+            "business": {
+              "alias": "Farbmodus:color/shadow-color"
+            }
+          }
+        },
+        {
+          "name": "color/tip-shadow/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/on-yellow"
+            },
+            "business": {
+              "alias": "Farbmodus:color/shadow-color"
+            }
+          }
+        },
+        {
+          "name": "color/highlight-line/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/on-yellow"
+            },
+            "business": {
+              "alias": "Farbmodus:color/line"
+            }
+          }
+        },
+        {
+          "name": "color/highlight-line/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/on-yellow"
+            },
+            "business": {
+              "alias": "Farbmodus:color/line"
+            }
+          }
+        },
+        {
+          "name": "color/button-primary-border/light",
+          "type": "COLOR",
+          "values": {
+            "ux": "initial",
+            "business": {
+              "alias": "Farbmodus:color/red"
+            }
+          }
+        },
+        {
+          "name": "color/button-primary-border/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": "initial",
+            "business": {
+              "alias": "Farbmodus:color/red"
+            }
+          }
+        },
+        {
+          "name": "color/button-secondary-hover-bg/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/yellow"
+            },
+            "business": {
+              "alias": "Farbmodus:color/surface-sunk"
+            }
+          }
+        },
+        {
+          "name": "color/button-secondary-hover-bg/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/yellow"
+            },
+            "business": {
+              "alias": "Farbmodus:color/surface-sunk"
+            }
+          }
+        },
+        {
+          "name": "color/button-secondary-hover-ink/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/on-yellow"
+            },
+            "business": {
+              "alias": "Farbmodus:color/ink"
+            }
+          }
+        },
+        {
+          "name": "color/button-secondary-hover-ink/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/on-yellow"
+            },
+            "business": {
+              "alias": "Farbmodus:color/ink"
+            }
+          }
+        },
+        {
+          "name": "color/highlight-pop/light",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/on-yellow"
+            },
+            "business": {
+              "alias": "Farbmodus:color/shadow-color"
+            }
+          }
+        },
+        {
+          "name": "color/highlight-pop/dark",
+          "type": "COLOR",
+          "values": {
+            "ux": {
+              "alias": "Farbmodus:color/on-yellow"
+            },
+            "business": {
+              "alias": "Farbmodus:color/shadow-color"
+            }
+          }
+        },
+        {
+          "name": "typography/fs-display-xl",
+          "type": "FLOAT",
+          "description": "Schriftgröße display-xl. Nur der Seitentitel der Startseite.",
+          "values": {
+            "ux": 72,
+            "business": 56
+          }
+        },
+        {
+          "name": "typography/lh-display-xl",
+          "type": "FLOAT",
+          "description": "Zeilenhöhe display-xl.",
+          "values": {
+            "ux": 1,
+            "business": 1.05
+          }
+        },
+        {
+          "name": "typography/fw-display-xl",
+          "type": "FLOAT",
+          "description": "Gewicht display-xl.",
+          "values": {
+            "ux": 400,
+            "business": 700
+          }
+        },
+        {
+          "name": "typography/fs-display",
+          "type": "FLOAT",
+          "description": "Schriftgröße display. H1 jeder Seite.",
+          "values": {
+            "ux": 52,
+            "business": 44
+          }
+        },
+        {
+          "name": "typography/lh-display",
+          "type": "FLOAT",
+          "description": "Zeilenhöhe display.",
+          "values": {
+            "ux": 1.05,
+            "business": 1.1
+          }
+        },
+        {
+          "name": "typography/fw-display",
+          "type": "FLOAT",
+          "description": "Gewicht display.",
+          "values": {
+            "ux": 400,
+            "business": 700
+          }
+        },
+        {
+          "name": "typography/fs-display-m",
+          "type": "FLOAT",
+          "description": "Schriftgröße display-m. H2 von Abschnitten, Titel des Ergebnisbereichs.",
+          "values": {
+            "ux": 34,
+            "business": 30
+          }
+        },
+        {
+          "name": "typography/lh-display-m",
+          "type": "FLOAT",
+          "description": "Zeilenhöhe display-m.",
+          "values": {
+            "ux": 1.1,
+            "business": 1.2
+          }
+        },
+        {
+          "name": "typography/fw-display-m",
+          "type": "FLOAT",
+          "description": "Gewicht display-m.",
+          "values": {
+            "ux": 400,
+            "business": 600
+          }
+        },
+        {
+          "name": "typography/fs-display-s",
+          "type": "FLOAT",
+          "description": "Schriftgröße display-s. Titel von Themenkarten.",
+          "values": {
+            "ux": 26,
+            "business": 22
+          }
+        },
+        {
+          "name": "typography/lh-display-s",
+          "type": "FLOAT",
+          "description": "Zeilenhöhe display-s.",
+          "values": {
+            "ux": 1.15,
+            "business": 1.25
+          }
+        },
+        {
+          "name": "typography/fw-display-s",
+          "type": "FLOAT",
+          "description": "Gewicht display-s.",
+          "values": {
+            "ux": 400,
+            "business": 600
+          }
+        },
+        {
+          "name": "typography/fs-title",
+          "type": "FLOAT",
+          "description": "Schriftgröße title. H3, Spaltentitel, Kartenbeschriftung.",
+          "values": {
+            "ux": 18,
+            "business": 18
+          }
+        },
+        {
+          "name": "typography/lh-title",
+          "type": "FLOAT",
+          "description": "Zeilenhöhe title.",
+          "values": {
+            "ux": 1.35,
+            "business": 1.35
+          }
+        },
+        {
+          "name": "typography/fw-title",
+          "type": "FLOAT",
+          "description": "Gewicht title.",
+          "values": {
+            "ux": 600,
+            "business": 600
+          }
+        },
+        {
+          "name": "typography/fs-lead",
+          "type": "FLOAT",
+          "description": "Schriftgröße lead. Einleitungstext unter H1.",
+          "values": {
+            "ux": 18,
+            "business": 18
+          }
+        },
+        {
+          "name": "typography/lh-lead",
+          "type": "FLOAT",
+          "description": "Zeilenhöhe lead.",
+          "values": {
+            "ux": 1.55,
+            "business": 1.55
+          }
+        },
+        {
+          "name": "typography/fw-lead",
+          "type": "FLOAT",
+          "description": "Gewicht lead.",
+          "values": {
+            "ux": 400,
+            "business": 400
+          }
+        },
+        {
+          "name": "typography/fs-sentence",
+          "type": "FLOAT",
+          "description": "Schriftgröße sentence. Der Stakeholder-Satz des Finders.",
+          "values": {
+            "ux": 20,
+            "business": 20
+          }
+        },
+        {
+          "name": "typography/lh-sentence",
+          "type": "FLOAT",
+          "description": "Zeilenhöhe sentence.",
+          "values": {
+            "ux": 1.45,
+            "business": 1.45
+          }
+        },
+        {
+          "name": "typography/fw-sentence",
+          "type": "FLOAT",
+          "description": "Gewicht sentence.",
+          "values": {
+            "ux": 500,
+            "business": 500
+          }
+        },
+        {
+          "name": "typography/fs-body",
+          "type": "FLOAT",
+          "description": "Schriftgröße body. Fließtext und Bedienelemente.",
+          "values": {
+            "ux": 16,
+            "business": 16
+          }
+        },
+        {
+          "name": "typography/lh-body",
+          "type": "FLOAT",
+          "description": "Zeilenhöhe body.",
+          "values": {
+            "ux": 1.5,
+            "business": 1.5
+          }
+        },
+        {
+          "name": "typography/fw-body",
+          "type": "FLOAT",
+          "description": "Gewicht body.",
+          "values": {
+            "ux": 400,
+            "business": 400
+          }
+        },
+        {
+          "name": "typography/fs-body-s",
+          "type": "FLOAT",
+          "description": "Schriftgröße body-s. Hinweise, Metadaten, Fußzeile.",
+          "values": {
+            "ux": 14,
+            "business": 14
+          }
+        },
+        {
+          "name": "typography/lh-body-s",
+          "type": "FLOAT",
+          "description": "Zeilenhöhe body-s.",
+          "values": {
+            "ux": 1.45,
+            "business": 1.45
+          }
+        },
+        {
+          "name": "typography/fw-body-s",
+          "type": "FLOAT",
+          "description": "Gewicht body-s.",
+          "values": {
+            "ux": 400,
+            "business": 400
+          }
+        },
+        {
+          "name": "typography/fs-label",
+          "type": "FLOAT",
+          "description": "Schriftgröße label. Versal-Labels über Werten.",
+          "values": {
+            "ux": 12,
+            "business": 12
+          }
+        },
+        {
+          "name": "typography/lh-label",
+          "type": "FLOAT",
+          "description": "Zeilenhöhe label.",
+          "values": {
+            "ux": 1.35,
+            "business": 1.35
+          }
+        },
+        {
+          "name": "typography/fw-label",
+          "type": "FLOAT",
+          "description": "Gewicht label.",
+          "values": {
+            "ux": 600,
+            "business": 600
+          }
+        },
+        {
+          "name": "typography/ls-label",
+          "type": "STRING",
+          "description": "Laufweite der Versal-Labels.",
+          "values": {
+            "ux": "0.06em",
+            "business": "0.06em"
+          }
+        },
+        {
+          "name": "typography/ls-display",
+          "type": "STRING",
+          "description": "NEU. Laufweite der Überschriften. business etwas enger.",
+          "values": {
+            "ux": "0em",
+            "business": "-0.02em"
+          }
+        },
+        {
+          "name": "typography/fs-display-xxl",
+          "type": "FLOAT",
+          "description": "NEU. Name auf dem Cover.",
+          "values": {
+            "ux": 80,
+            "business": 64
+          }
+        },
+        {
+          "name": "typography/fs-display-l",
+          "type": "FLOAT",
+          "description": "NEU. Titel im Band (früher fest 40px).",
+          "values": {
+            "ux": 40,
+            "business": 34
+          }
+        },
+        {
+          "name": "typography/fs-sentence-l",
+          "type": "FLOAT",
+          "description": "NEU. Satz im Ergebnisbereich des Finders (früher fest 22px).",
+          "values": {
+            "ux": 22,
+            "business": 22
+          }
+        },
+        {
+          "name": "typography/fs-body-l",
+          "type": "FLOAT",
+          "description": "NEU. Etwas größerer Text: Kettenglied, Markenname (früher fest 17px).",
+          "values": {
+            "ux": 17,
+            "business": 17
+          }
+        },
+        {
+          "name": "typography/fs-ui",
+          "type": "FLOAT",
+          "description": "NEU. Bedienelemente: Buttons, Chips, Navigation (früher fest 15px).",
+          "values": {
+            "ux": 15,
+            "business": 15
+          }
+        },
+        {
+          "name": "typography/fs-small",
+          "type": "FLOAT",
+          "description": "NEU. Kleine Metadaten unter Auswahlkarten (früher fest 13px).",
+          "values": {
+            "ux": 13,
+            "business": 13
+          }
+        },
+        {
+          "name": "typography/font-display",
+          "type": "STRING",
+          "description": "Schrift für Überschriften. ux: Boogaloo, business: Inter (Gewicht über fw-display-*).",
+          "values": {
+            "ux": "Boogaloo, \"Arial Rounded MT Bold\", system-ui, sans-serif",
+            "business": "Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif"
+          }
+        },
+        {
+          "name": "typography/font-sans",
+          "type": "STRING",
+          "description": "Schrift für alles andere.",
+          "values": {
+            "ux": "Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+            "business": "Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif"
+          }
+        },
+        {
+          "name": "space/space-1",
+          "type": "FLOAT",
+          "description": "Abstand Icon zu Text in Badges.",
+          "values": {
+            "ux": 4,
+            "business": 4
+          }
+        },
+        {
+          "name": "space/space-2",
+          "type": "FLOAT",
+          "description": "Abstand zwischen Chips und Karten in Listen.",
+          "values": {
+            "ux": 8,
+            "business": 8
+          }
+        },
+        {
+          "name": "space/space-3",
+          "type": "FLOAT",
+          "description": "Abstand zwischen Buttons.",
+          "values": {
+            "ux": 12,
+            "business": 12
+          }
+        },
+        {
+          "name": "space/space-4",
+          "type": "FLOAT",
+          "description": "Seitenrand mobil; Innenabstand kleiner Karten.",
+          "values": {
+            "ux": 16,
+            "business": 16
+          }
+        },
+        {
+          "name": "space/space-5",
+          "type": "FLOAT",
+          "description": "Abstand zwischen Spalten und Karten im Raster.",
+          "values": {
+            "ux": 20,
+            "business": 20
+          }
+        },
+        {
+          "name": "space/space-6",
+          "type": "FLOAT",
+          "description": "Innenabstand von Spalten und Themenkarten.",
+          "values": {
+            "ux": 24,
+            "business": 24
+          }
+        },
+        {
+          "name": "space/space-8",
+          "type": "FLOAT",
+          "description": "Innenabstand des Ergebnisbereichs (Desktop).",
+          "values": {
+            "ux": 32,
+            "business": 32
+          }
+        },
+        {
+          "name": "space/space-10",
+          "type": "FLOAT",
+          "description": "Seitenrand Desktop; Abstand zwischen Abschnitten.",
+          "values": {
+            "ux": 40,
+            "business": 40
+          }
+        },
+        {
+          "name": "space/space-16",
+          "type": "FLOAT",
+          "description": "Abstand über der Seitenüberschrift (Desktop).",
+          "values": {
+            "ux": 64,
+            "business": 64
+          }
+        },
+        {
+          "name": "radius/radius-xs",
+          "type": "FLOAT",
+          "description": "NEU. Kleine Markierungen im Text (früher fest 4px).",
+          "values": {
+            "ux": 4,
+            "business": 2
+          }
+        },
+        {
+          "name": "radius/radius-s",
+          "type": "FLOAT",
+          "description": "Segment-Schalter innen, kleine Felder.",
+          "values": {
+            "ux": 8,
+            "business": 4
+          }
+        },
+        {
+          "name": "radius/radius-m",
+          "type": "FLOAT",
+          "description": "Buttons, Eingabefelder, Auswahlkarten.",
+          "values": {
+            "ux": 12,
+            "business": 6
+          }
+        },
+        {
+          "name": "radius/radius-l",
+          "type": "FLOAT",
+          "description": "Spalten, Themenkarten, Kettenglieder.",
+          "values": {
+            "ux": 16,
+            "business": 8
+          }
+        },
+        {
+          "name": "radius/radius-xl",
+          "type": "FLOAT",
+          "description": "Große Flächen: Ergebnisbereich, Abschnitte mit Folienfarbe.",
+          "values": {
+            "ux": 24,
+            "business": 12
+          }
+        },
+        {
+          "name": "radius/radius-pill",
+          "type": "FLOAT",
+          "description": "Chips und Badges.",
+          "values": {
+            "ux": 999,
+            "business": 999
+          }
+        },
+        {
+          "name": "radius/radius-round",
+          "type": "STRING",
+          "description": "NEU. Kreise: Radio, Info-Button, Nummern.",
+          "values": {
+            "ux": "50%",
+            "business": "50%"
+          }
+        },
+        {
+          "name": "size/contour-width",
+          "type": "FLOAT",
+          "description": "Dicke der Kontur an Karten, Spalten, Bändern und Bildrahmen. business: 1px.",
+          "values": {
+            "ux": 3,
+            "business": 1
+          }
+        },
+        {
+          "name": "size/border-width-control",
+          "type": "FLOAT",
+          "description": "NEU. Rahmen von Buttons, Chips, Feldern, Auswahlkarten (früher fest 2px).",
+          "values": {
+            "ux": 2,
+            "business": 1
+          }
+        },
+        {
+          "name": "size/border-width-thin",
+          "type": "FLOAT",
+          "description": "NEU. Dünne Rahmen: Schritte, Leerzustände (früher fest 1.5px).",
+          "values": {
+            "ux": 1.5,
+            "business": 1
+          }
+        },
+        {
+          "name": "size/border-width-hairline",
+          "type": "FLOAT",
+          "description": "NEU. Haarlinie: Trennlinien, Badge-Rand (früher fest 1px).",
+          "values": {
+            "ux": 1,
+            "business": 1
+          }
+        },
+        {
+          "name": "size/border-width-highlight",
+          "type": "FLOAT",
+          "description": "NEU. Innenkontur hervorgehobener Etiketten (früher fest 2px).",
+          "values": {
+            "ux": 2,
+            "business": 1
+          }
+        },
+        {
+          "name": "size/focus-width",
+          "type": "FLOAT",
+          "description": "NEU. Breite des Fokusrings (früher fest 3px).",
+          "values": {
+            "ux": 3,
+            "business": 3
+          }
+        },
+        {
+          "name": "size/focus-offset",
+          "type": "FLOAT",
+          "description": "NEU. Abstand des Fokusrings (früher fest 3px).",
+          "values": {
+            "ux": 3,
+            "business": 3
+          }
+        },
+        {
+          "name": "size/pop-offset",
+          "type": "FLOAT",
+          "description": "Versatz des harten Schattens (x und y). business: 0.",
+          "values": {
+            "ux": 5,
+            "business": 0
+          }
+        },
+        {
+          "name": "size/touch-min",
+          "type": "FLOAT",
+          "description": "Mindesthöhe und -breite von Bedienelementen auf Touch-Geräten.",
+          "values": {
+            "ux": 44,
+            "business": 44
+          }
+        },
+        {
+          "name": "size/content-max",
+          "type": "FLOAT",
+          "description": "Maximale Inhaltsbreite.",
+          "values": {
+            "ux": 1200,
+            "business": 1200
+          }
+        },
+        {
+          "name": "size/breakpoint-mobile",
+          "type": "FLOAT",
+          "description": "Darunter: einspaltig, Mobile-Schriftgrößen.",
+          "values": {
+            "ux": 760,
+            "business": 760
+          }
+        },
+        {
+          "name": "shadow/shadow-control",
+          "type": "STRING",
+          "description": "NEU. Schatten von Buttons, Schaltern, Feldern (ohne Farbe; Farbe kommt aus dem Kontext). Früher fest 3px 3px 0.",
+          "values": {
+            "ux": "3px 3px 0",
+            "business": "0 0 0"
+          }
+        },
+        {
+          "name": "shadow/shadow-control-hover",
+          "type": "STRING",
+          "description": "NEU. Schatten beim Hover (früher 4px 4px 0).",
+          "values": {
+            "ux": "4px 4px 0",
+            "business": "0 0 0"
+          }
+        },
+        {
+          "name": "shadow/shadow-control-active",
+          "type": "STRING",
+          "description": "NEU. Schatten beim Drücken (früher 1px 1px 0).",
+          "values": {
+            "ux": "1px 1px 0",
+            "business": "0 0 0"
+          }
+        },
+        {
+          "name": "shadow/shadow-control-lg",
+          "type": "STRING",
+          "description": "NEU. Schatten großer Buttons (pop-offset).",
+          "values": {
+            "ux": "5px 5px 0",
+            "business": "0 0 0"
+          }
+        },
+        {
+          "name": "shadow/shadow-card",
+          "type": "STRING",
+          "description": "NEU. Schatten von Karten, Spalten und Ergebnis (pop-offset).",
+          "values": {
+            "ux": "5px 5px 0",
+            "business": "0 1px 3px"
+          }
+        },
+        {
+          "name": "shadow/shadow-card-hover",
+          "type": "STRING",
+          "description": "NEU. Schatten großer Karten beim Hover (früher 8px 8px 0).",
+          "values": {
+            "ux": "8px 8px 0",
+            "business": "0 6px 16px"
+          }
+        },
+        {
+          "name": "shadow/shadow-selected",
+          "type": "STRING",
+          "description": "NEU. Schatten gewählter Auswahlkarten und gefüllter Kettenglieder.",
+          "values": {
+            "ux": "3px 3px 0",
+            "business": "0 0 0"
+          }
+        },
+        {
+          "name": "shadow/shadow-tip",
+          "type": "STRING",
+          "description": "NEU. Schatten des Tooltips (früher 4px 4px 0).",
+          "values": {
+            "ux": "4px 4px 0",
+            "business": "0 6px 16px"
+          }
+        },
+        {
+          "name": "shadow/shadow-figure",
+          "type": "STRING",
+          "description": "NEU. Schatten des Titelbilds (früher 10px 10px 0).",
+          "values": {
+            "ux": "10px 10px 0",
+            "business": "0 0 0"
+          }
+        },
+        {
+          "name": "shadow/shadow-figure-mobile",
+          "type": "STRING",
+          "description": "NEU. Schatten des Titelbilds mobil (früher 6px 6px 0).",
+          "values": {
+            "ux": "6px 6px 0",
+            "business": "0 0 0"
+          }
+        },
+        {
+          "name": "effect/hover-lift",
+          "type": "FLOAT",
+          "description": "NEU. Anheben von Buttons beim Hover (x und y). business: 0.",
+          "values": {
+            "ux": -1,
+            "business": 0
+          }
+        },
+        {
+          "name": "effect/hover-lift-card",
+          "type": "FLOAT",
+          "description": "NEU. Anheben großer Karten beim Hover. business: 0.",
+          "values": {
+            "ux": -3,
+            "business": 0
+          }
+        },
+        {
+          "name": "effect/press-shift",
+          "type": "FLOAT",
+          "description": "NEU. Absinken beim Drücken. business: 0.",
+          "values": {
+            "ux": 2,
+            "business": 0
+          }
+        },
+        {
+          "name": "effect/band-pattern",
+          "type": "STRING",
+          "description": "NEU. Rasterpunkte der Bänder. business: none.",
+          "values": {
+            "ux": "radial-gradient(rgb(0 0 0 / 0.17) 1.5px, transparent 1.7px)",
+            "business": "none"
+          }
+        },
+        {
+          "name": "effect/band-pattern-size",
+          "type": "STRING",
+          "description": "NEU. Abstand der Rasterpunkte.",
+          "values": {
+            "ux": "11px 11px",
+            "business": "11px 11px"
+          }
+        },
+        {
+          "name": "effect/hero-rays",
+          "type": "STRING",
+          "description": "NEU. Strahlen hinter dem Titelbild. business: none.",
+          "values": {
+            "ux": "repeating-conic-gradient(at 30%, rgb(0 0 0 / 0.07) 0deg 5deg, transparent 5deg 14deg)",
+            "business": "none"
+          }
+        },
+        {
+          "name": "effect/show-illustration",
+          "type": "STRING",
+          "description": "NEU. Sichtbarkeit von Bildern und Illustrationen (Cover, Titelbild). business: none.",
+          "values": {
+            "ux": "block",
+            "business": "none"
+          }
+        },
+        {
+          "name": "effect/tilt-figure",
+          "type": "STRING",
+          "description": "NEU. Schieflage von Bildrahmen. business: 0deg.",
+          "values": {
+            "ux": "-1.2deg",
+            "business": "0deg"
+          }
+        },
+        {
+          "name": "effect/tilt-teaser",
+          "type": "STRING",
+          "description": "NEU. Schieflage von Teaser-Rahmen. business: 0deg.",
+          "values": {
+            "ux": "0.8deg",
+            "business": "0deg"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Farbmodus",
+      "modes": [
+        "light",
+        "dark"
+      ],
+      "variables": [
+        {
+          "name": "color/surface",
+          "type": "COLOR",
+          "description": "Seitenhintergrund.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/surface/light"
+            },
+            "dark": {
+              "alias": "Stil:color/surface/dark"
+            }
+          }
+        },
+        {
+          "name": "color/surface-raised",
+          "type": "COLOR",
+          "description": "Karten, Spalten, Eingabefelder. Hell gleich surface, abgesetzt nur durch line.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/surface-raised/light"
+            },
+            "dark": {
+              "alias": "Stil:color/surface-raised/dark"
+            }
+          }
+        },
+        {
+          "name": "color/surface-sunk",
+          "type": "COLOR",
+          "description": "Vertiefte Flächen: Fußzeile, Segment-Schalter, deaktivierte Buttons.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/surface-sunk/light"
+            },
+            "dark": {
+              "alias": "Stil:color/surface-sunk/dark"
+            }
+          }
+        },
+        {
+          "name": "color/line",
+          "type": "COLOR",
+          "description": "Trennlinien und Kartenränder ohne Bedeutung.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/line/light"
+            },
+            "dark": {
+              "alias": "Stil:color/line/dark"
+            }
+          }
+        },
+        {
+          "name": "color/line-strong",
+          "type": "COLOR",
+          "description": "Ränder von Bedienelementen (Eingabefeld, Chip, Radio, gestrichelte Leerzustände). Mindestens 3:1 auf surface, surface-sunk und allen -soft-Flächen.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/line-strong/light"
+            },
+            "dark": {
+              "alias": "Stil:color/line-strong/dark"
+            }
+          }
+        },
+        {
+          "name": "color/ink",
+          "type": "COLOR",
+          "description": "Haupttext auf surface, surface-raised, surface-sunk und allen -soft-Flächen. Auf einer yellow-Füllung steht on-yellow, nicht ink.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/ink/light"
+            },
+            "dark": {
+              "alias": "Stil:color/ink/dark"
+            }
+          }
+        },
+        {
+          "name": "color/ink-muted",
+          "type": "COLOR",
+          "description": "Nebentext, Metadaten, Platzhalter. Auf surface, surface-sunk und allen -soft-Flächen ≥ 5,6:1.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/ink-muted/light"
+            },
+            "dark": {
+              "alias": "Stil:color/ink-muted/dark"
+            }
+          }
+        },
+        {
+          "name": "color/red",
+          "type": "COLOR",
+          "description": "INTERAKTION: Füllung des Haupt-Buttons, Linktext, Fokusring. Nicht für Auswahl, Fehler oder Dekoration. Im Stil business ein dunkles Petrol.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/red/light"
+            },
+            "dark": {
+              "alias": "Stil:color/red/dark"
+            }
+          }
+        },
+        {
+          "name": "color/red-hover",
+          "type": "COLOR",
+          "description": "Hover und gedrückt für red-Flächen und Links.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/red-hover/light"
+            },
+            "dark": {
+              "alias": "Stil:color/red-hover/dark"
+            }
+          }
+        },
+        {
+          "name": "color/red-soft",
+          "type": "COLOR",
+          "description": "Ruhige Fläche in der Interaktionsfarbe; selten.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/red-soft/light"
+            },
+            "dark": {
+              "alias": "Stil:color/red-soft/dark"
+            }
+          }
+        },
+        {
+          "name": "color/on-red",
+          "type": "COLOR",
+          "description": "Text und Icons auf einer red-Füllung.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/on-red/light"
+            },
+            "dark": {
+              "alias": "Stil:color/on-red/dark"
+            }
+          }
+        },
+        {
+          "name": "color/on-ink",
+          "type": "COLOR",
+          "description": "Text und Häkchen auf einer ink-Füllung (gewählter Chip, Radio). Alias von surface.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/on-ink/light"
+            },
+            "dark": {
+              "alias": "Stil:color/on-ink/dark"
+            }
+          }
+        },
+        {
+          "name": "color/contour",
+          "type": "COLOR",
+          "description": "Kontur von Karten, Spalten, Bändern. Im Stil ux die Comic-Kontur in ink, im Stil business eine ruhige Linie (line).",
+          "values": {
+            "light": {
+              "alias": "Stil:color/contour/light"
+            },
+            "dark": {
+              "alias": "Stil:color/contour/dark"
+            }
+          }
+        },
+        {
+          "name": "color/focus-ring",
+          "type": "COLOR",
+          "description": "Fokusring. Alias von red.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/focus-ring/light"
+            },
+            "dark": {
+              "alias": "Stil:color/focus-ring/dark"
+            }
+          }
+        },
+        {
+          "name": "color/link",
+          "type": "COLOR",
+          "description": "Links im Fließtext, unterstrichen. Alias von red.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/link/light"
+            },
+            "dark": {
+              "alias": "Stil:color/link/dark"
+            }
+          }
+        },
+        {
+          "name": "color/yellow",
+          "type": "COLOR",
+          "description": "HERVORHEBUNG: das Wichtigste einer Ansicht (Ergebnis, eingesetzte Bausteine, „Bald“-Etikett). Nur als Fläche mit on-yellow darauf, nie als Textfarbe. Im Stil business ein gedämpftes Gold.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/yellow/light"
+            },
+            "dark": {
+              "alias": "Stil:color/yellow/dark"
+            }
+          }
+        },
+        {
+          "name": "color/yellow-soft",
+          "type": "COLOR",
+          "description": "Ruhige Fläche in der Hervorhebungsfarbe.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/yellow-soft/light"
+            },
+            "dark": {
+              "alias": "Stil:color/yellow-soft/dark"
+            }
+          }
+        },
+        {
+          "name": "color/yellow-ink",
+          "type": "COLOR",
+          "description": "Getönter Text auf yellow-soft.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/yellow-ink/light"
+            },
+            "dark": {
+              "alias": "Stil:color/yellow-ink/dark"
+            }
+          }
+        },
+        {
+          "name": "color/on-yellow",
+          "type": "COLOR",
+          "description": "Text, Icons und Konturen auf einer yellow-Fläche.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/on-yellow/light"
+            },
+            "dark": {
+              "alias": "Stil:color/on-yellow/dark"
+            }
+          }
+        },
+        {
+          "name": "color/blue",
+          "type": "COLOR",
+          "description": "WISSEN & INFORMATION: Erklärungen, Tooltips, KPI-Icons. Keine Interaktion. Im Stil business ein kühles Blau-Grau.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/blue/light"
+            },
+            "dark": {
+              "alias": "Stil:color/blue/dark"
+            }
+          }
+        },
+        {
+          "name": "color/blue-soft",
+          "type": "COLOR",
+          "description": "Ruhige Fläche in der Wissensfarbe.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/blue-soft/light"
+            },
+            "dark": {
+              "alias": "Stil:color/blue-soft/dark"
+            }
+          }
+        },
+        {
+          "name": "color/on-blue",
+          "type": "COLOR",
+          "description": "Text, Icons und Konturen auf einer blue-Fläche.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/on-blue/light"
+            },
+            "dark": {
+              "alias": "Stil:color/on-blue/dark"
+            }
+          }
+        },
+        {
+          "name": "color/ok",
+          "type": "COLOR",
+          "description": "Status „gut, direkt“: Text auf ok-soft. Immer mit Wort oder Symbol.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/ok/light"
+            },
+            "dark": {
+              "alias": "Stil:color/ok/dark"
+            }
+          }
+        },
+        {
+          "name": "color/ok-soft",
+          "type": "COLOR",
+          "description": "Hintergrund für ok.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/ok-soft/light"
+            },
+            "dark": {
+              "alias": "Stil:color/ok-soft/dark"
+            }
+          }
+        },
+        {
+          "name": "color/caution",
+          "type": "COLOR",
+          "description": "Status „Vorsicht, indirekt“: Text auf caution-soft. Immer mit Info-Symbol.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/caution/light"
+            },
+            "dark": {
+              "alias": "Stil:color/caution/dark"
+            }
+          }
+        },
+        {
+          "name": "color/caution-soft",
+          "type": "COLOR",
+          "description": "Hintergrund für caution.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/caution-soft/light"
+            },
+            "dark": {
+              "alias": "Stil:color/caution-soft/dark"
+            }
+          }
+        },
+        {
+          "name": "color/control-border",
+          "type": "COLOR",
+          "description": "NEU. Rahmen von Buttons, Chips, Feldern und Schaltern (≥ 3:1). Im Stil ux die Kontur (ink), im Stil business line-strong.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/control-border/light"
+            },
+            "dark": {
+              "alias": "Stil:color/control-border/dark"
+            }
+          }
+        },
+        {
+          "name": "color/shadow-color",
+          "type": "COLOR",
+          "description": "NEU. Farbe der Schatten. Im Stil ux die Kontur (harter Comic-Schatten), im Stil business ein transparentes Navy.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/shadow-color/light"
+            },
+            "dark": {
+              "alias": "Stil:color/shadow-color/dark"
+            }
+          }
+        },
+        {
+          "name": "color/band-yellow-bg",
+          "type": "COLOR",
+          "description": "NEU. Fläche des gelben Bands. Im Stil business die ruhige Variante yellow-soft.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/band-yellow-bg/light"
+            },
+            "dark": {
+              "alias": "Stil:color/band-yellow-bg/dark"
+            }
+          }
+        },
+        {
+          "name": "color/band-yellow-ink",
+          "type": "COLOR",
+          "description": "NEU. Text auf dem gelben Band.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/band-yellow-ink/light"
+            },
+            "dark": {
+              "alias": "Stil:color/band-yellow-ink/dark"
+            }
+          }
+        },
+        {
+          "name": "color/band-yellow-line",
+          "type": "COLOR",
+          "description": "NEU. Konturen und Rahmen von Bedienelementen auf dem gelben Band.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/band-yellow-line/light"
+            },
+            "dark": {
+              "alias": "Stil:color/band-yellow-line/dark"
+            }
+          }
+        },
+        {
+          "name": "color/band-yellow-pop",
+          "type": "COLOR",
+          "description": "NEU. Schattenfarbe auf dem gelben Band.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/band-yellow-pop/light"
+            },
+            "dark": {
+              "alias": "Stil:color/band-yellow-pop/dark"
+            }
+          }
+        },
+        {
+          "name": "color/band-yellow-focus",
+          "type": "COLOR",
+          "description": "NEU. Fokusring auf dem gelben Band.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/band-yellow-focus/light"
+            },
+            "dark": {
+              "alias": "Stil:color/band-yellow-focus/dark"
+            }
+          }
+        },
+        {
+          "name": "color/band-blue-bg",
+          "type": "COLOR",
+          "description": "NEU. Fläche des blauen Bands. Im Stil business die ruhige Variante blue-soft.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/band-blue-bg/light"
+            },
+            "dark": {
+              "alias": "Stil:color/band-blue-bg/dark"
+            }
+          }
+        },
+        {
+          "name": "color/band-blue-ink",
+          "type": "COLOR",
+          "description": "NEU. Text auf dem blauen Band.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/band-blue-ink/light"
+            },
+            "dark": {
+              "alias": "Stil:color/band-blue-ink/dark"
+            }
+          }
+        },
+        {
+          "name": "color/band-blue-line",
+          "type": "COLOR",
+          "description": "NEU. Konturen und Rahmen von Bedienelementen auf dem blauen Band.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/band-blue-line/light"
+            },
+            "dark": {
+              "alias": "Stil:color/band-blue-line/dark"
+            }
+          }
+        },
+        {
+          "name": "color/band-blue-pop",
+          "type": "COLOR",
+          "description": "NEU. Schattenfarbe auf dem blauen Band (im Stil ux gelb-dunkel wie im Original).",
+          "values": {
+            "light": {
+              "alias": "Stil:color/band-blue-pop/light"
+            },
+            "dark": {
+              "alias": "Stil:color/band-blue-pop/dark"
+            }
+          }
+        },
+        {
+          "name": "color/band-blue-focus",
+          "type": "COLOR",
+          "description": "NEU. Fokusring auf dem blauen Band.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/band-blue-focus/light"
+            },
+            "dark": {
+              "alias": "Stil:color/band-blue-focus/dark"
+            }
+          }
+        },
+        {
+          "name": "color/tip-border",
+          "type": "COLOR",
+          "description": "NEU. Rahmen des Tooltips (früher fest on-yellow).",
+          "values": {
+            "light": {
+              "alias": "Stil:color/tip-border/light"
+            },
+            "dark": {
+              "alias": "Stil:color/tip-border/dark"
+            }
+          }
+        },
+        {
+          "name": "color/tip-shadow",
+          "type": "COLOR",
+          "description": "NEU. Schattenfarbe des Tooltips (früher fest on-yellow).",
+          "values": {
+            "light": {
+              "alias": "Stil:color/tip-shadow/light"
+            },
+            "dark": {
+              "alias": "Stil:color/tip-shadow/dark"
+            }
+          }
+        },
+        {
+          "name": "color/highlight-line",
+          "type": "COLOR",
+          "description": "NEU. Kontur hervorgehobener Elemente auf gelber Fläche (Ergebnis-Satz, Stufen). Im Stil business die ruhige line.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/highlight-line/light"
+            },
+            "dark": {
+              "alias": "Stil:color/highlight-line/dark"
+            }
+          }
+        },
+        {
+          "name": "color/button-primary-border",
+          "type": "COLOR",
+          "description": "NEU. Rahmen des Haupt-Buttons. ux: initial = Kontur aus dem Kontext (auf Bändern die Schriftfarbe der Fläche); business: die Füllfarbe selbst.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/button-primary-border/light"
+            },
+            "dark": {
+              "alias": "Stil:color/button-primary-border/dark"
+            }
+          }
+        },
+        {
+          "name": "color/button-secondary-hover-bg",
+          "type": "COLOR",
+          "description": "NEU. Fläche des Secondary-Buttons beim Hover. ux: Gelb wie im Original; business: ruhiges surface-sunk.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/button-secondary-hover-bg/light"
+            },
+            "dark": {
+              "alias": "Stil:color/button-secondary-hover-bg/dark"
+            }
+          }
+        },
+        {
+          "name": "color/button-secondary-hover-ink",
+          "type": "COLOR",
+          "description": "NEU. Schrift des Secondary-Buttons beim Hover.",
+          "values": {
+            "light": {
+              "alias": "Stil:color/button-secondary-hover-ink/light"
+            },
+            "dark": {
+              "alias": "Stil:color/button-secondary-hover-ink/dark"
+            }
+          }
+        },
+        {
+          "name": "color/highlight-pop",
+          "type": "COLOR",
+          "description": "NEU. Schattenfarbe hervorgehobener Elemente (Ergebnis-Satz).",
+          "values": {
+            "light": {
+              "alias": "Stil:color/highlight-pop/light"
+            },
+            "dark": {
+              "alias": "Stil:color/highlight-pop/dark"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

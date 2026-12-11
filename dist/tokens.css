@@ -1,0 +1,383 @@
+/* ROI of UX – Design Tokens. ERZEUGT von scripts/build-tokens.mjs aus tokens/*.json. Nicht von Hand ändern. */
+/* Zwei Achsen: data-style="ux|business" (Stil) und data-theme="light|dark" (Farbmodus).
+   Ein Teilbaum mit eigenem Stil trägt immer beide Attribute. */
+
+:root {
+  --ls-label: 0.06em;
+  --fs-sentence-l: 22px;
+  --fs-body-l: 17px;
+  --fs-ui: 15px;
+  --fs-small: 13px;
+  --font-sans: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-16: 64px;
+  --radius-pill: 999px;
+  --radius-round: 50%;
+  --border-width-hairline: 1px;
+  --focus-width: 3px;
+  --focus-offset: 3px;
+  --touch-min: 44px;
+  --content-max: 1200px;
+  --breakpoint-mobile: 760px;
+  --band-pattern-size: 11px 11px;
+}
+
+/* Stil (unabhängig vom Farbmodus) */
+:root,
+[data-style="ux"] {
+  --fs-display-xl: 72px;
+  --lh-display-xl: 1;
+  --fw-display-xl: 400;
+  --fs-display: 52px;
+  --lh-display: 1.05;
+  --fw-display: 400;
+  --fs-display-m: 34px;
+  --lh-display-m: 1.1;
+  --fw-display-m: 400;
+  --fs-display-s: 26px;
+  --lh-display-s: 1.15;
+  --fw-display-s: 400;
+  --fs-title: 18px;
+  --lh-title: 1.35;
+  --fw-title: 600;
+  --fs-lead: 18px;
+  --lh-lead: 1.55;
+  --fw-lead: 400;
+  --fs-sentence: 20px;
+  --lh-sentence: 1.45;
+  --fw-sentence: 500;
+  --fs-body: 16px;
+  --lh-body: 1.5;
+  --fw-body: 400;
+  --fs-body-s: 14px;
+  --lh-body-s: 1.45;
+  --fw-body-s: 400;
+  --fs-label: 12px;
+  --lh-label: 1.35;
+  --fw-label: 600;
+  --ls-display: 0em;
+  --fs-display-xxl: 80px;
+  --fs-display-l: 40px;
+  --font-display: Boogaloo, "Arial Rounded MT Bold", system-ui, sans-serif;
+  --radius-xs: 4px;
+  --radius-s: 8px;
+  --radius-m: 12px;
+  --radius-l: 16px;
+  --radius-xl: 24px;
+  --contour-width: 3px;
+  --border-width-control: 2px;
+  --border-width-thin: 1.5px;
+  --border-width-highlight: 2px;
+  --pop-offset: 5px;
+  --shadow-control: 3px 3px 0;
+  --shadow-control-hover: 4px 4px 0;
+  --shadow-control-active: 1px 1px 0;
+  --shadow-control-lg: 5px 5px 0;
+  --shadow-card: 5px 5px 0;
+  --shadow-card-hover: 8px 8px 0;
+  --shadow-selected: 3px 3px 0;
+  --shadow-tip: 4px 4px 0;
+  --shadow-figure: 10px 10px 0;
+  --shadow-figure-mobile: 6px 6px 0;
+  --hover-lift: -1px;
+  --hover-lift-card: -3px;
+  --press-shift: 2px;
+  --band-pattern: radial-gradient(rgb(0 0 0 / 0.17) 1.5px, transparent 1.7px);
+  --hero-rays: repeating-conic-gradient(at 30%, rgb(0 0 0 / 0.07) 0deg 5deg, transparent 5deg 14deg);
+  --show-illustration: block;
+  --tilt-figure: -1.2deg;
+  --tilt-teaser: 0.8deg;
+}
+[data-style="business"] {
+  --fs-display-xl: 56px;
+  --lh-display-xl: 1.05;
+  --fw-display-xl: 700;
+  --fs-display: 44px;
+  --lh-display: 1.1;
+  --fw-display: 700;
+  --fs-display-m: 30px;
+  --lh-display-m: 1.2;
+  --fw-display-m: 600;
+  --fs-display-s: 22px;
+  --lh-display-s: 1.25;
+  --fw-display-s: 600;
+  --fs-title: 18px;
+  --lh-title: 1.35;
+  --fw-title: 600;
+  --fs-lead: 18px;
+  --lh-lead: 1.55;
+  --fw-lead: 400;
+  --fs-sentence: 20px;
+  --lh-sentence: 1.45;
+  --fw-sentence: 500;
+  --fs-body: 16px;
+  --lh-body: 1.5;
+  --fw-body: 400;
+  --fs-body-s: 14px;
+  --lh-body-s: 1.45;
+  --fw-body-s: 400;
+  --fs-label: 12px;
+  --lh-label: 1.35;
+  --fw-label: 600;
+  --ls-display: -0.02em;
+  --fs-display-xxl: 64px;
+  --fs-display-l: 34px;
+  --font-display: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --radius-xs: 2px;
+  --radius-s: 4px;
+  --radius-m: 6px;
+  --radius-l: 8px;
+  --radius-xl: 12px;
+  --contour-width: 1px;
+  --border-width-control: 1px;
+  --border-width-thin: 1px;
+  --border-width-highlight: 1px;
+  --pop-offset: 0px;
+  --shadow-control: 0 0 0;
+  --shadow-control-hover: 0 0 0;
+  --shadow-control-active: 0 0 0;
+  --shadow-control-lg: 0 0 0;
+  --shadow-card: 0 1px 3px;
+  --shadow-card-hover: 0 6px 16px;
+  --shadow-selected: 0 0 0;
+  --shadow-tip: 0 6px 16px;
+  --shadow-figure: 0 0 0;
+  --shadow-figure-mobile: 0 0 0;
+  --hover-lift: 0px;
+  --hover-lift-card: 0px;
+  --press-shift: 0px;
+  --band-pattern: none;
+  --hero-rays: none;
+  --show-illustration: none;
+  --tilt-figure: 0deg;
+  --tilt-teaser: 0deg;
+}
+
+/* Farbe: ux × light */
+:root,
+[data-style="ux"][data-theme="light"],
+[data-style="ux"]:not([data-theme]) {
+  --surface: #ffffff;
+  --surface-raised: #ffffff;
+  --surface-sunk: #f5f6f8;
+  --line: #e3e5ea;
+  --line-strong: #868c98;
+  --ink: #17191e;
+  --ink-muted: #5a6070;
+  --red: #d50007;
+  --red-hover: #b00006;
+  --red-soft: #ffefef;
+  --on-red: #ffffff;
+  --on-ink: var(--surface);
+  --contour: var(--ink);
+  --focus-ring: var(--red);
+  --link: var(--red);
+  --yellow: #fdc800;
+  --yellow-soft: #fffae6;
+  --yellow-ink: #6b5300;
+  --on-yellow: #17191e;
+  --blue: #0053bd;
+  --blue-soft: #ecf4ff;
+  --on-blue: #ffffff;
+  --ok: #1b5e38;
+  --ok-soft: #e5f3ea;
+  --caution: #7a3e00;
+  --caution-soft: #fff1dd;
+  --control-border: var(--contour);
+  --shadow-color: var(--contour);
+  --band-yellow-bg: var(--yellow);
+  --band-yellow-ink: var(--on-yellow);
+  --band-yellow-line: var(--on-yellow);
+  --band-yellow-pop: var(--on-yellow);
+  --band-yellow-focus: var(--on-yellow);
+  --band-blue-bg: var(--blue);
+  --band-blue-ink: var(--on-blue);
+  --band-blue-line: var(--on-blue);
+  --band-blue-pop: var(--on-yellow);
+  --band-blue-focus: var(--on-blue);
+  --tip-border: var(--on-yellow);
+  --tip-shadow: var(--on-yellow);
+  --highlight-line: var(--on-yellow);
+  --button-primary-border: initial;
+  --button-secondary-hover-bg: var(--yellow);
+  --button-secondary-hover-ink: var(--on-yellow);
+  --highlight-pop: var(--on-yellow);
+  color-scheme: light;
+}
+
+/* Farbe: ux × dark */
+[data-style="ux"][data-theme="dark"],
+:root[data-theme="dark"]:not([data-style]) {
+  --surface: #121418;
+  --surface-raised: #1b1e24;
+  --surface-sunk: #0e1013;
+  --line: #2c313a;
+  --line-strong: #737a88;
+  --ink: #eef0f4;
+  --ink-muted: #a6acb8;
+  --red: #ff6b6e;
+  --red-hover: #ff8f91;
+  --red-soft: #3a1416;
+  --on-red: #121418;
+  --on-ink: var(--surface);
+  --contour: var(--ink);
+  --focus-ring: var(--red);
+  --link: var(--red);
+  --yellow: #fdc800;
+  --yellow-soft: #352b05;
+  --yellow-ink: #ffd84d;
+  --on-yellow: #121418;
+  --blue: #7eb0ff;
+  --blue-soft: #10233f;
+  --on-blue: #121418;
+  --ok: #94dbb2;
+  --ok-soft: #12301f;
+  --caution: #f4c978;
+  --caution-soft: #3a2a10;
+  --control-border: var(--contour);
+  --shadow-color: var(--contour);
+  --band-yellow-bg: var(--yellow);
+  --band-yellow-ink: var(--on-yellow);
+  --band-yellow-line: var(--on-yellow);
+  --band-yellow-pop: var(--on-yellow);
+  --band-yellow-focus: var(--on-yellow);
+  --band-blue-bg: var(--blue);
+  --band-blue-ink: var(--on-blue);
+  --band-blue-line: var(--on-blue);
+  --band-blue-pop: var(--on-yellow);
+  --band-blue-focus: var(--on-blue);
+  --tip-border: var(--on-yellow);
+  --tip-shadow: var(--on-yellow);
+  --highlight-line: var(--on-yellow);
+  --button-primary-border: initial;
+  --button-secondary-hover-bg: var(--yellow);
+  --button-secondary-hover-ink: var(--on-yellow);
+  --highlight-pop: var(--on-yellow);
+  color-scheme: dark;
+}
+
+/* Farbe: business × light */
+[data-style="business"][data-theme="light"],
+[data-style="business"]:not([data-theme]) {
+  --surface: #ffffff;
+  --surface-raised: #ffffff;
+  --surface-sunk: #f4f6f8;
+  --line: #dde3e9;
+  --line-strong: #7a8796;
+  --ink: #152232;
+  --ink-muted: #4f5d6d;
+  --red: #0b5c6e;
+  --red-hover: #08475a;
+  --red-soft: #e7f2f4;
+  --on-red: #ffffff;
+  --on-ink: var(--surface);
+  --contour: var(--line);
+  --focus-ring: var(--red);
+  --link: var(--red);
+  --yellow: #e6d29e;
+  --yellow-soft: #faf5e7;
+  --yellow-ink: #6a5318;
+  --on-yellow: #152232;
+  --blue: #3d5a75;
+  --blue-soft: #edf2f7;
+  --on-blue: #ffffff;
+  --ok: #1e5e3f;
+  --ok-soft: #e6f1eb;
+  --caution: #7a490d;
+  --caution-soft: #faf0df;
+  --control-border: var(--line-strong);
+  --shadow-color: rgb(16 24 40 / 0.12);
+  --band-yellow-bg: var(--yellow-soft);
+  --band-yellow-ink: var(--ink);
+  --band-yellow-line: var(--line-strong);
+  --band-yellow-pop: var(--shadow-color);
+  --band-yellow-focus: var(--focus-ring);
+  --band-blue-bg: var(--blue-soft);
+  --band-blue-ink: var(--ink);
+  --band-blue-line: var(--line-strong);
+  --band-blue-pop: var(--shadow-color);
+  --band-blue-focus: var(--focus-ring);
+  --tip-border: var(--blue);
+  --tip-shadow: var(--shadow-color);
+  --highlight-line: var(--line);
+  --button-primary-border: var(--red);
+  --button-secondary-hover-bg: var(--surface-sunk);
+  --button-secondary-hover-ink: var(--ink);
+  --highlight-pop: var(--shadow-color);
+  color-scheme: light;
+}
+
+/* Farbe: business × dark */
+[data-style="business"][data-theme="dark"] {
+  --surface: #0f161d;
+  --surface-raised: #16202a;
+  --surface-sunk: #0b1116;
+  --line: #283440;
+  --line-strong: #6f7d8c;
+  --ink: #e6ebf0;
+  --ink-muted: #a3aebb;
+  --red: #6cc0cf;
+  --red-hover: #92d2dd;
+  --red-soft: #10292f;
+  --on-red: #0b141a;
+  --on-ink: var(--surface);
+  --contour: var(--line);
+  --focus-ring: var(--red);
+  --link: var(--red);
+  --yellow: #d6bb76;
+  --yellow-soft: #29230f;
+  --yellow-ink: #e8d29b;
+  --on-yellow: #141a20;
+  --blue: #9db6cd;
+  --blue-soft: #132130;
+  --on-blue: #0f161d;
+  --ok: #91d2ae;
+  --ok-soft: #11291c;
+  --caution: #e8c07c;
+  --caution-soft: #2d2311;
+  --control-border: var(--line-strong);
+  --shadow-color: rgb(0 0 0 / 0.45);
+  --band-yellow-bg: var(--yellow-soft);
+  --band-yellow-ink: var(--ink);
+  --band-yellow-line: var(--line-strong);
+  --band-yellow-pop: var(--shadow-color);
+  --band-yellow-focus: var(--focus-ring);
+  --band-blue-bg: var(--blue-soft);
+  --band-blue-ink: var(--ink);
+  --band-blue-line: var(--line-strong);
+  --band-blue-pop: var(--shadow-color);
+  --band-blue-focus: var(--focus-ring);
+  --tip-border: var(--blue);
+  --tip-shadow: var(--shadow-color);
+  --highlight-line: var(--line);
+  --button-primary-border: var(--red);
+  --button-secondary-hover-bg: var(--surface-sunk);
+  --button-secondary-hover-ink: var(--ink);
+  --highlight-pop: var(--shadow-color);
+  color-scheme: dark;
+}
+
+/* Mobil (unter breakpoint-mobile) */
+@media (width <= 759.98px) {
+  :root, [data-style="ux"] {
+    --fs-display-xl: 44px;
+    --fs-display: 36px;
+    --fs-display-m: 28px;
+    --fs-lead: 16px;
+    --fs-sentence: 18px;
+  }
+  [data-style="business"] {
+    --fs-display-xl: 38px;
+    --fs-display: 32px;
+    --fs-display-m: 26px;
+    --fs-lead: 16px;
+    --fs-sentence: 18px;
+  }
+}

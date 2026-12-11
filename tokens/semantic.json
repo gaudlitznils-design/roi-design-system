@@ -1,0 +1,1864 @@
+{
+  "$description": "ROI of UX – semantische Tokens. Werte je Stil (ux, business) und Farbmodus (light, dark) stehen in $extensions[\"com.roi-of-ux\"].modes; $value ist der Wert für ux/light. Verweise in geschweiften Klammern zeigen auf primitives.json (palette, font, dimension) oder auf andere semantische Tokens.",
+  "$extensions": {
+    "com.roi-of-ux": {
+      "collections": {
+        "Stil": [
+          "ux",
+          "business"
+        ],
+        "Farbmodus": [
+          "light",
+          "dark"
+        ]
+      }
+    }
+  },
+  "color": {
+    "surface": {
+      "$type": "color",
+      "$value": "{palette.gray.0}",
+      "$description": "Seitenhintergrund.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": {
+              "light": "{palette.gray.0}",
+              "dark": "{palette.gray.950}"
+            },
+            "business": {
+              "light": "{palette.slate.0}",
+              "dark": "{palette.slate.950}"
+            }
+          }
+        }
+      }
+    },
+    "surface-raised": {
+      "$type": "color",
+      "$value": "{palette.gray.0}",
+      "$description": "Karten, Spalten, Eingabefelder. Hell gleich surface, abgesetzt nur durch line.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": {
+              "light": "{palette.gray.0}",
+              "dark": "{palette.gray.920}"
+            },
+            "business": {
+              "light": "{palette.slate.0}",
+              "dark": "{palette.slate.920}"
+            }
+          }
+        }
+      }
+    },
+    "surface-sunk": {
+      "$type": "color",
+      "$value": "{palette.gray.50}",
+      "$description": "Vertiefte Flächen: Fußzeile, Segment-Schalter, deaktivierte Buttons.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": {
+              "light": "{palette.gray.50}",
+              "dark": "{palette.gray.975}"
+            },
+            "business": {
+              "light": "{palette.slate.50}",
+              "dark": "{palette.slate.975}"
+            }
+          }
+        }
+      }
+    },
+    "line": {
+      "$type": "color",
+      "$value": "{palette.gray.200}",
+      "$description": "Trennlinien und Kartenränder ohne Bedeutung.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": {
+              "light": "{palette.gray.200}",
+              "dark": "{palette.gray.850}"
+            },
+            "business": {
+              "light": "{palette.slate.200}",
+              "dark": "{palette.slate.850}"
+            }
+          }
+        }
+      }
+    },
+    "line-strong": {
+      "$type": "color",
+      "$value": "{palette.gray.500}",
+      "$description": "Ränder von Bedienelementen (Eingabefeld, Chip, Radio, gestrichelte Leerzustände). Mindestens 3:1 auf surface, surface-sunk und allen -soft-Flächen.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": {
+              "light": "{palette.gray.500}",
+              "dark": "{palette.gray.550}"
+            },
+            "business": {
+              "light": "{palette.slate.500}",
+              "dark": "{palette.slate.550}"
+            }
+          }
+        }
+      }
+    },
+    "ink": {
+      "$type": "color",
+      "$value": "{palette.gray.900}",
+      "$description": "Haupttext auf surface, surface-raised, surface-sunk und allen -soft-Flächen. Auf einer yellow-Füllung steht on-yellow, nicht ink.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": {
+              "light": "{palette.gray.900}",
+              "dark": "{palette.gray.100}"
+            },
+            "business": {
+              "light": "{palette.slate.900}",
+              "dark": "{palette.slate.100}"
+            }
+          }
+        }
+      }
+    },
+    "ink-muted": {
+      "$type": "color",
+      "$value": "{palette.gray.650}",
+      "$description": "Nebentext, Metadaten, Platzhalter. Auf surface, surface-sunk und allen -soft-Flächen ≥ 5,6:1.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": {
+              "light": "{palette.gray.650}",
+              "dark": "{palette.gray.400}"
+            },
+            "business": {
+              "light": "{palette.slate.650}",
+              "dark": "{palette.slate.400}"
+            }
+          }
+        }
+      }
+    },
+    "red": {
+      "$type": "color",
+      "$value": "{palette.pop-red.600}",
+      "$description": "INTERAKTION: Füllung des Haupt-Buttons, Linktext, Fokusring. Nicht für Auswahl, Fehler oder Dekoration. Im Stil business ein dunkles Petrol.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "role": "Interaktion",
+          "modes": {
+            "ux": {
+              "light": "{palette.pop-red.600}",
+              "dark": "{palette.pop-red.300}"
+            },
+            "business": {
+              "light": "{palette.petrol.700}",
+              "dark": "{palette.petrol.300}"
+            }
+          }
+        }
+      }
+    },
+    "red-hover": {
+      "$type": "color",
+      "$value": "{palette.pop-red.700}",
+      "$description": "Hover und gedrückt für red-Flächen und Links.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "role": "Interaktion",
+          "modes": {
+            "ux": {
+              "light": "{palette.pop-red.700}",
+              "dark": "{palette.pop-red.200}"
+            },
+            "business": {
+              "light": "{palette.petrol.800}",
+              "dark": "{palette.petrol.200}"
+            }
+          }
+        }
+      }
+    },
+    "red-soft": {
+      "$type": "color",
+      "$value": "{palette.pop-red.50}",
+      "$description": "Ruhige Fläche in der Interaktionsfarbe; selten.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "role": "Interaktion",
+          "modes": {
+            "ux": {
+              "light": "{palette.pop-red.50}",
+              "dark": "{palette.pop-red.950}"
+            },
+            "business": {
+              "light": "{palette.petrol.50}",
+              "dark": "{palette.petrol.950}"
+            }
+          }
+        }
+      }
+    },
+    "on-red": {
+      "$type": "color",
+      "$value": "{palette.gray.0}",
+      "$description": "Text und Icons auf einer red-Füllung.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "role": "Interaktion",
+          "modes": {
+            "ux": {
+              "light": "{palette.gray.0}",
+              "dark": "{palette.gray.950}"
+            },
+            "business": {
+              "light": "{palette.slate.0}",
+              "dark": "{palette.slate.990}"
+            }
+          }
+        }
+      }
+    },
+    "on-ink": {
+      "$type": "color",
+      "$value": "{color.surface}",
+      "$description": "Text und Häkchen auf einer ink-Füllung (gewählter Chip, Radio). Alias von surface.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": {
+              "light": "{color.surface}",
+              "dark": "{color.surface}"
+            },
+            "business": {
+              "light": "{color.surface}",
+              "dark": "{color.surface}"
+            }
+          }
+        }
+      }
+    },
+    "contour": {
+      "$type": "color",
+      "$value": "{color.ink}",
+      "$description": "Kontur von Karten, Spalten, Bändern. Im Stil ux die Comic-Kontur in ink, im Stil business eine ruhige Linie (line).",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": {
+              "light": "{color.ink}",
+              "dark": "{color.ink}"
+            },
+            "business": {
+              "light": "{color.line}",
+              "dark": "{color.line}"
+            }
+          }
+        }
+      }
+    },
+    "focus-ring": {
+      "$type": "color",
+      "$value": "{color.red}",
+      "$description": "Fokusring. Alias von red.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "role": "Interaktion",
+          "modes": {
+            "ux": {
+              "light": "{color.red}",
+              "dark": "{color.red}"
+            },
+            "business": {
+              "light": "{color.red}",
+              "dark": "{color.red}"
+            }
+          }
+        }
+      }
+    },
+    "link": {
+      "$type": "color",
+      "$value": "{color.red}",
+      "$description": "Links im Fließtext, unterstrichen. Alias von red.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "role": "Interaktion",
+          "modes": {
+            "ux": {
+              "light": "{color.red}",
+              "dark": "{color.red}"
+            },
+            "business": {
+              "light": "{color.red}",
+              "dark": "{color.red}"
+            }
+          }
+        }
+      }
+    },
+    "yellow": {
+      "$type": "color",
+      "$value": "{palette.pop-yellow.400}",
+      "$description": "HERVORHEBUNG: das Wichtigste einer Ansicht (Ergebnis, eingesetzte Bausteine, „Bald“-Etikett). Nur als Fläche mit on-yellow darauf, nie als Textfarbe. Im Stil business ein gedämpftes Gold.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "role": "Hervorhebung",
+          "modes": {
+            "ux": {
+              "light": "{palette.pop-yellow.400}",
+              "dark": "{palette.pop-yellow.400}"
+            },
+            "business": {
+              "light": "{palette.gold.300}",
+              "dark": "{palette.gold.400}"
+            }
+          }
+        }
+      }
+    },
+    "yellow-soft": {
+      "$type": "color",
+      "$value": "{palette.pop-yellow.50}",
+      "$description": "Ruhige Fläche in der Hervorhebungsfarbe.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "role": "Hervorhebung",
+          "modes": {
+            "ux": {
+              "light": "{palette.pop-yellow.50}",
+              "dark": "{palette.pop-yellow.950}"
+            },
+            "business": {
+              "light": "{palette.gold.50}",
+              "dark": "{palette.gold.950}"
+            }
+          }
+        }
+      }
+    },
+    "yellow-ink": {
+      "$type": "color",
+      "$value": "{palette.pop-yellow.800}",
+      "$description": "Getönter Text auf yellow-soft.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "role": "Hervorhebung",
+          "modes": {
+            "ux": {
+              "light": "{palette.pop-yellow.800}",
+              "dark": "{palette.pop-yellow.200}"
+            },
+            "business": {
+              "light": "{palette.gold.800}",
+              "dark": "{palette.gold.200}"
+            }
+          }
+        }
+      }
+    },
+    "on-yellow": {
+      "$type": "color",
+      "$value": "{palette.gray.900}",
+      "$description": "Text, Icons und Konturen auf einer yellow-Fläche.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "role": "Hervorhebung",
+          "modes": {
+            "ux": {
+              "light": "{palette.gray.900}",
+              "dark": "{palette.gray.950}"
+            },
+            "business": {
+              "light": "{palette.slate.900}",
+              "dark": "{palette.slate.925}"
+            }
+          }
+        }
+      }
+    },
+    "blue": {
+      "$type": "color",
+      "$value": "{palette.pop-blue.700}",
+      "$description": "WISSEN & INFORMATION: Erklärungen, Tooltips, KPI-Icons. Keine Interaktion. Im Stil business ein kühles Blau-Grau.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "role": "Wissen",
+          "modes": {
+            "ux": {
+              "light": "{palette.pop-blue.700}",
+              "dark": "{palette.pop-blue.300}"
+            },
+            "business": {
+              "light": "{palette.steel.600}",
+              "dark": "{palette.steel.300}"
+            }
+          }
+        }
+      }
+    },
+    "blue-soft": {
+      "$type": "color",
+      "$value": "{palette.pop-blue.50}",
+      "$description": "Ruhige Fläche in der Wissensfarbe.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "role": "Wissen",
+          "modes": {
+            "ux": {
+              "light": "{palette.pop-blue.50}",
+              "dark": "{palette.pop-blue.950}"
+            },
+            "business": {
+              "light": "{palette.steel.50}",
+              "dark": "{palette.steel.950}"
+            }
+          }
+        }
+      }
+    },
+    "on-blue": {
+      "$type": "color",
+      "$value": "{palette.gray.0}",
+      "$description": "Text, Icons und Konturen auf einer blue-Fläche.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "role": "Wissen",
+          "modes": {
+            "ux": {
+              "light": "{palette.gray.0}",
+              "dark": "{palette.gray.950}"
+            },
+            "business": {
+              "light": "{palette.slate.0}",
+              "dark": "{palette.slate.950}"
+            }
+          }
+        }
+      }
+    },
+    "ok": {
+      "$type": "color",
+      "$value": "{palette.green.800}",
+      "$description": "Status „gut, direkt“: Text auf ok-soft. Immer mit Wort oder Symbol.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "role": "Status",
+          "modes": {
+            "ux": {
+              "light": "{palette.green.800}",
+              "dark": "{palette.green.200}"
+            },
+            "business": {
+              "light": "{palette.b-green.800}",
+              "dark": "{palette.b-green.200}"
+            }
+          }
+        }
+      }
+    },
+    "ok-soft": {
+      "$type": "color",
+      "$value": "{palette.green.50}",
+      "$description": "Hintergrund für ok.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "role": "Status",
+          "modes": {
+            "ux": {
+              "light": "{palette.green.50}",
+              "dark": "{palette.green.950}"
+            },
+            "business": {
+              "light": "{palette.b-green.50}",
+              "dark": "{palette.b-green.950}"
+            }
+          }
+        }
+      }
+    },
+    "caution": {
+      "$type": "color",
+      "$value": "{palette.amber.800}",
+      "$description": "Status „Vorsicht, indirekt“: Text auf caution-soft. Immer mit Info-Symbol.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "role": "Status",
+          "modes": {
+            "ux": {
+              "light": "{palette.amber.800}",
+              "dark": "{palette.amber.200}"
+            },
+            "business": {
+              "light": "{palette.b-amber.800}",
+              "dark": "{palette.b-amber.200}"
+            }
+          }
+        }
+      }
+    },
+    "caution-soft": {
+      "$type": "color",
+      "$value": "{palette.amber.50}",
+      "$description": "Hintergrund für caution.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "role": "Status",
+          "modes": {
+            "ux": {
+              "light": "{palette.amber.50}",
+              "dark": "{palette.amber.950}"
+            },
+            "business": {
+              "light": "{palette.b-amber.50}",
+              "dark": "{palette.b-amber.950}"
+            }
+          }
+        }
+      }
+    },
+    "control-border": {
+      "$type": "color",
+      "$value": "{color.contour}",
+      "$description": "NEU. Rahmen von Buttons, Chips, Feldern und Schaltern (≥ 3:1). Im Stil ux die Kontur (ink), im Stil business line-strong.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": {
+              "light": "{color.contour}",
+              "dark": "{color.contour}"
+            },
+            "business": {
+              "light": "{color.line-strong}",
+              "dark": "{color.line-strong}"
+            }
+          }
+        }
+      }
+    },
+    "shadow-color": {
+      "$type": "color",
+      "$value": "{color.contour}",
+      "$description": "NEU. Farbe der Schatten. Im Stil ux die Kontur (harter Comic-Schatten), im Stil business ein transparentes Navy.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": {
+              "light": "{color.contour}",
+              "dark": "{color.contour}"
+            },
+            "business": {
+              "light": "{palette.alpha.shadow-light}",
+              "dark": "{palette.alpha.shadow-dark}"
+            }
+          }
+        }
+      }
+    },
+    "band-yellow-bg": {
+      "$type": "color",
+      "$value": "{color.yellow}",
+      "$description": "NEU. Fläche des gelben Bands. Im Stil business die ruhige Variante yellow-soft.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "role": "Hervorhebung",
+          "modes": {
+            "ux": {
+              "light": "{color.yellow}",
+              "dark": "{color.yellow}"
+            },
+            "business": {
+              "light": "{color.yellow-soft}",
+              "dark": "{color.yellow-soft}"
+            }
+          }
+        }
+      }
+    },
+    "band-yellow-ink": {
+      "$type": "color",
+      "$value": "{color.on-yellow}",
+      "$description": "NEU. Text auf dem gelben Band.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "role": "Hervorhebung",
+          "modes": {
+            "ux": {
+              "light": "{color.on-yellow}",
+              "dark": "{color.on-yellow}"
+            },
+            "business": {
+              "light": "{color.ink}",
+              "dark": "{color.ink}"
+            }
+          }
+        }
+      }
+    },
+    "band-yellow-line": {
+      "$type": "color",
+      "$value": "{color.on-yellow}",
+      "$description": "NEU. Konturen und Rahmen von Bedienelementen auf dem gelben Band.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "role": "Hervorhebung",
+          "modes": {
+            "ux": {
+              "light": "{color.on-yellow}",
+              "dark": "{color.on-yellow}"
+            },
+            "business": {
+              "light": "{color.line-strong}",
+              "dark": "{color.line-strong}"
+            }
+          }
+        }
+      }
+    },
+    "band-yellow-pop": {
+      "$type": "color",
+      "$value": "{color.on-yellow}",
+      "$description": "NEU. Schattenfarbe auf dem gelben Band.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "role": "Hervorhebung",
+          "modes": {
+            "ux": {
+              "light": "{color.on-yellow}",
+              "dark": "{color.on-yellow}"
+            },
+            "business": {
+              "light": "{color.shadow-color}",
+              "dark": "{color.shadow-color}"
+            }
+          }
+        }
+      }
+    },
+    "band-yellow-focus": {
+      "$type": "color",
+      "$value": "{color.on-yellow}",
+      "$description": "NEU. Fokusring auf dem gelben Band.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "role": "Hervorhebung",
+          "modes": {
+            "ux": {
+              "light": "{color.on-yellow}",
+              "dark": "{color.on-yellow}"
+            },
+            "business": {
+              "light": "{color.focus-ring}",
+              "dark": "{color.focus-ring}"
+            }
+          }
+        }
+      }
+    },
+    "band-blue-bg": {
+      "$type": "color",
+      "$value": "{color.blue}",
+      "$description": "NEU. Fläche des blauen Bands. Im Stil business die ruhige Variante blue-soft.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "role": "Wissen",
+          "modes": {
+            "ux": {
+              "light": "{color.blue}",
+              "dark": "{color.blue}"
+            },
+            "business": {
+              "light": "{color.blue-soft}",
+              "dark": "{color.blue-soft}"
+            }
+          }
+        }
+      }
+    },
+    "band-blue-ink": {
+      "$type": "color",
+      "$value": "{color.on-blue}",
+      "$description": "NEU. Text auf dem blauen Band.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "role": "Wissen",
+          "modes": {
+            "ux": {
+              "light": "{color.on-blue}",
+              "dark": "{color.on-blue}"
+            },
+            "business": {
+              "light": "{color.ink}",
+              "dark": "{color.ink}"
+            }
+          }
+        }
+      }
+    },
+    "band-blue-line": {
+      "$type": "color",
+      "$value": "{color.on-blue}",
+      "$description": "NEU. Konturen und Rahmen von Bedienelementen auf dem blauen Band.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "role": "Wissen",
+          "modes": {
+            "ux": {
+              "light": "{color.on-blue}",
+              "dark": "{color.on-blue}"
+            },
+            "business": {
+              "light": "{color.line-strong}",
+              "dark": "{color.line-strong}"
+            }
+          }
+        }
+      }
+    },
+    "band-blue-pop": {
+      "$type": "color",
+      "$value": "{color.on-yellow}",
+      "$description": "NEU. Schattenfarbe auf dem blauen Band (im Stil ux gelb-dunkel wie im Original).",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "role": "Wissen",
+          "modes": {
+            "ux": {
+              "light": "{color.on-yellow}",
+              "dark": "{color.on-yellow}"
+            },
+            "business": {
+              "light": "{color.shadow-color}",
+              "dark": "{color.shadow-color}"
+            }
+          }
+        }
+      }
+    },
+    "band-blue-focus": {
+      "$type": "color",
+      "$value": "{color.on-blue}",
+      "$description": "NEU. Fokusring auf dem blauen Band.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "role": "Wissen",
+          "modes": {
+            "ux": {
+              "light": "{color.on-blue}",
+              "dark": "{color.on-blue}"
+            },
+            "business": {
+              "light": "{color.focus-ring}",
+              "dark": "{color.focus-ring}"
+            }
+          }
+        }
+      }
+    },
+    "tip-border": {
+      "$type": "color",
+      "$value": "{color.on-yellow}",
+      "$description": "NEU. Rahmen des Tooltips (früher fest on-yellow).",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "role": "Wissen",
+          "modes": {
+            "ux": {
+              "light": "{color.on-yellow}",
+              "dark": "{color.on-yellow}"
+            },
+            "business": {
+              "light": "{color.blue}",
+              "dark": "{color.blue}"
+            }
+          }
+        }
+      }
+    },
+    "tip-shadow": {
+      "$type": "color",
+      "$value": "{color.on-yellow}",
+      "$description": "NEU. Schattenfarbe des Tooltips (früher fest on-yellow).",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "role": "Wissen",
+          "modes": {
+            "ux": {
+              "light": "{color.on-yellow}",
+              "dark": "{color.on-yellow}"
+            },
+            "business": {
+              "light": "{color.shadow-color}",
+              "dark": "{color.shadow-color}"
+            }
+          }
+        }
+      }
+    },
+    "highlight-line": {
+      "$type": "color",
+      "$value": "{color.on-yellow}",
+      "$description": "NEU. Kontur hervorgehobener Elemente auf gelber Fläche (Ergebnis-Satz, Stufen). Im Stil business die ruhige line.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "role": "Hervorhebung",
+          "modes": {
+            "ux": {
+              "light": "{color.on-yellow}",
+              "dark": "{color.on-yellow}"
+            },
+            "business": {
+              "light": "{color.line}",
+              "dark": "{color.line}"
+            }
+          }
+        }
+      }
+    },
+    "button-primary-border": {
+      "$type": "color",
+      "$value": "initial",
+      "$description": "NEU. Rahmen des Haupt-Buttons. ux: initial = Kontur aus dem Kontext (auf Bändern die Schriftfarbe der Fläche); business: die Füllfarbe selbst.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "role": "Interaktion",
+          "modes": {
+            "ux": {
+              "light": "initial",
+              "dark": "initial"
+            },
+            "business": {
+              "light": "{color.red}",
+              "dark": "{color.red}"
+            }
+          }
+        }
+      }
+    },
+    "button-secondary-hover-bg": {
+      "$type": "color",
+      "$value": "{color.yellow}",
+      "$description": "NEU. Fläche des Secondary-Buttons beim Hover. ux: Gelb wie im Original; business: ruhiges surface-sunk.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": {
+              "light": "{color.yellow}",
+              "dark": "{color.yellow}"
+            },
+            "business": {
+              "light": "{color.surface-sunk}",
+              "dark": "{color.surface-sunk}"
+            }
+          }
+        }
+      }
+    },
+    "button-secondary-hover-ink": {
+      "$type": "color",
+      "$value": "{color.on-yellow}",
+      "$description": "NEU. Schrift des Secondary-Buttons beim Hover.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": {
+              "light": "{color.on-yellow}",
+              "dark": "{color.on-yellow}"
+            },
+            "business": {
+              "light": "{color.ink}",
+              "dark": "{color.ink}"
+            }
+          }
+        }
+      }
+    },
+    "highlight-pop": {
+      "$type": "color",
+      "$value": "{color.on-yellow}",
+      "$description": "NEU. Schattenfarbe hervorgehobener Elemente (Ergebnis-Satz).",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "role": "Hervorhebung",
+          "modes": {
+            "ux": {
+              "light": "{color.on-yellow}",
+              "dark": "{color.on-yellow}"
+            },
+            "business": {
+              "light": "{color.shadow-color}",
+              "dark": "{color.shadow-color}"
+            }
+          }
+        }
+      }
+    }
+  },
+  "typography": {
+    "fs-display-xl": {
+      "$type": "dimension",
+      "$value": "{dimension.72}",
+      "$description": "Schriftgröße display-xl. Nur der Seitentitel der Startseite.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "{dimension.72}",
+            "business": "{dimension.56}"
+          },
+          "mobile": {
+            "ux": "{dimension.44}",
+            "business": "{dimension.38}"
+          }
+        }
+      }
+    },
+    "lh-display-xl": {
+      "$type": "number",
+      "$value": 1,
+      "$description": "Zeilenhöhe display-xl.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": 1,
+            "business": 1.05
+          }
+        }
+      }
+    },
+    "fw-display-xl": {
+      "$type": "fontWeight",
+      "$value": 400,
+      "$description": "Gewicht display-xl.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": 400,
+            "business": 700
+          }
+        }
+      }
+    },
+    "fs-display": {
+      "$type": "dimension",
+      "$value": "{dimension.52}",
+      "$description": "Schriftgröße display. H1 jeder Seite.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "{dimension.52}",
+            "business": "{dimension.44}"
+          },
+          "mobile": {
+            "ux": "{dimension.36}",
+            "business": "{dimension.32}"
+          }
+        }
+      }
+    },
+    "lh-display": {
+      "$type": "number",
+      "$value": 1.05,
+      "$description": "Zeilenhöhe display.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": 1.05,
+            "business": 1.1
+          }
+        }
+      }
+    },
+    "fw-display": {
+      "$type": "fontWeight",
+      "$value": 400,
+      "$description": "Gewicht display.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": 400,
+            "business": 700
+          }
+        }
+      }
+    },
+    "fs-display-m": {
+      "$type": "dimension",
+      "$value": "{dimension.34}",
+      "$description": "Schriftgröße display-m. H2 von Abschnitten, Titel des Ergebnisbereichs.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "{dimension.34}",
+            "business": "{dimension.30}"
+          },
+          "mobile": {
+            "ux": "{dimension.28}",
+            "business": "{dimension.26}"
+          }
+        }
+      }
+    },
+    "lh-display-m": {
+      "$type": "number",
+      "$value": 1.1,
+      "$description": "Zeilenhöhe display-m.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": 1.1,
+            "business": 1.2
+          }
+        }
+      }
+    },
+    "fw-display-m": {
+      "$type": "fontWeight",
+      "$value": 400,
+      "$description": "Gewicht display-m.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": 400,
+            "business": 600
+          }
+        }
+      }
+    },
+    "fs-display-s": {
+      "$type": "dimension",
+      "$value": "{dimension.26}",
+      "$description": "Schriftgröße display-s. Titel von Themenkarten.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "{dimension.26}",
+            "business": "{dimension.22}"
+          }
+        }
+      }
+    },
+    "lh-display-s": {
+      "$type": "number",
+      "$value": 1.15,
+      "$description": "Zeilenhöhe display-s.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": 1.15,
+            "business": 1.25
+          }
+        }
+      }
+    },
+    "fw-display-s": {
+      "$type": "fontWeight",
+      "$value": 400,
+      "$description": "Gewicht display-s.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": 400,
+            "business": 600
+          }
+        }
+      }
+    },
+    "fs-title": {
+      "$type": "dimension",
+      "$value": "{dimension.18}",
+      "$description": "Schriftgröße title. H3, Spaltentitel, Kartenbeschriftung.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "{dimension.18}",
+            "business": "{dimension.18}"
+          }
+        }
+      }
+    },
+    "lh-title": {
+      "$type": "number",
+      "$value": 1.35,
+      "$description": "Zeilenhöhe title.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": 1.35,
+            "business": 1.35
+          }
+        }
+      }
+    },
+    "fw-title": {
+      "$type": "fontWeight",
+      "$value": 600,
+      "$description": "Gewicht title.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": 600,
+            "business": 600
+          }
+        }
+      }
+    },
+    "fs-lead": {
+      "$type": "dimension",
+      "$value": "{dimension.18}",
+      "$description": "Schriftgröße lead. Einleitungstext unter H1.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "{dimension.18}",
+            "business": "{dimension.18}"
+          },
+          "mobile": {
+            "ux": "{dimension.16}",
+            "business": "{dimension.16}"
+          }
+        }
+      }
+    },
+    "lh-lead": {
+      "$type": "number",
+      "$value": 1.55,
+      "$description": "Zeilenhöhe lead.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": 1.55,
+            "business": 1.55
+          }
+        }
+      }
+    },
+    "fw-lead": {
+      "$type": "fontWeight",
+      "$value": 400,
+      "$description": "Gewicht lead.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": 400,
+            "business": 400
+          }
+        }
+      }
+    },
+    "fs-sentence": {
+      "$type": "dimension",
+      "$value": "{dimension.20}",
+      "$description": "Schriftgröße sentence. Der Stakeholder-Satz des Finders.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "{dimension.20}",
+            "business": "{dimension.20}"
+          },
+          "mobile": {
+            "ux": "{dimension.18}",
+            "business": "{dimension.18}"
+          }
+        }
+      }
+    },
+    "lh-sentence": {
+      "$type": "number",
+      "$value": 1.45,
+      "$description": "Zeilenhöhe sentence.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": 1.45,
+            "business": 1.45
+          }
+        }
+      }
+    },
+    "fw-sentence": {
+      "$type": "fontWeight",
+      "$value": 500,
+      "$description": "Gewicht sentence.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": 500,
+            "business": 500
+          }
+        }
+      }
+    },
+    "fs-body": {
+      "$type": "dimension",
+      "$value": "{dimension.16}",
+      "$description": "Schriftgröße body. Fließtext und Bedienelemente.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "{dimension.16}",
+            "business": "{dimension.16}"
+          }
+        }
+      }
+    },
+    "lh-body": {
+      "$type": "number",
+      "$value": 1.5,
+      "$description": "Zeilenhöhe body.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": 1.5,
+            "business": 1.5
+          }
+        }
+      }
+    },
+    "fw-body": {
+      "$type": "fontWeight",
+      "$value": 400,
+      "$description": "Gewicht body.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": 400,
+            "business": 400
+          }
+        }
+      }
+    },
+    "fs-body-s": {
+      "$type": "dimension",
+      "$value": "{dimension.14}",
+      "$description": "Schriftgröße body-s. Hinweise, Metadaten, Fußzeile.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "{dimension.14}",
+            "business": "{dimension.14}"
+          }
+        }
+      }
+    },
+    "lh-body-s": {
+      "$type": "number",
+      "$value": 1.45,
+      "$description": "Zeilenhöhe body-s.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": 1.45,
+            "business": 1.45
+          }
+        }
+      }
+    },
+    "fw-body-s": {
+      "$type": "fontWeight",
+      "$value": 400,
+      "$description": "Gewicht body-s.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": 400,
+            "business": 400
+          }
+        }
+      }
+    },
+    "fs-label": {
+      "$type": "dimension",
+      "$value": "{dimension.12}",
+      "$description": "Schriftgröße label. Versal-Labels über Werten.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "{dimension.12}",
+            "business": "{dimension.12}"
+          }
+        }
+      }
+    },
+    "lh-label": {
+      "$type": "number",
+      "$value": 1.35,
+      "$description": "Zeilenhöhe label.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": 1.35,
+            "business": 1.35
+          }
+        }
+      }
+    },
+    "fw-label": {
+      "$type": "fontWeight",
+      "$value": 600,
+      "$description": "Gewicht label.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": 600,
+            "business": 600
+          }
+        }
+      }
+    },
+    "ls-label": {
+      "$type": "dimension",
+      "$value": "0.06em",
+      "$description": "Laufweite der Versal-Labels."
+    },
+    "ls-display": {
+      "$type": "dimension",
+      "$value": "0em",
+      "$description": "NEU. Laufweite der Überschriften. business etwas enger.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "0em",
+            "business": "-0.02em"
+          }
+        }
+      }
+    },
+    "fs-display-xxl": {
+      "$type": "dimension",
+      "$value": "{dimension.80}",
+      "$description": "NEU. Name auf dem Cover.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "{dimension.80}",
+            "business": "{dimension.64}"
+          }
+        }
+      }
+    },
+    "fs-display-l": {
+      "$type": "dimension",
+      "$value": "{dimension.40}",
+      "$description": "NEU. Titel im Band (früher fest 40px).",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "{dimension.40}",
+            "business": "{dimension.34}"
+          }
+        }
+      }
+    },
+    "fs-sentence-l": {
+      "$type": "dimension",
+      "$value": "{dimension.22}",
+      "$description": "NEU. Satz im Ergebnisbereich des Finders (früher fest 22px)."
+    },
+    "fs-body-l": {
+      "$type": "dimension",
+      "$value": "{dimension.17}",
+      "$description": "NEU. Etwas größerer Text: Kettenglied, Markenname (früher fest 17px)."
+    },
+    "fs-ui": {
+      "$type": "dimension",
+      "$value": "{dimension.15}",
+      "$description": "NEU. Bedienelemente: Buttons, Chips, Navigation (früher fest 15px)."
+    },
+    "fs-small": {
+      "$type": "dimension",
+      "$value": "{dimension.13}",
+      "$description": "NEU. Kleine Metadaten unter Auswahlkarten (früher fest 13px)."
+    },
+    "font-display": {
+      "$type": "fontFamily",
+      "$value": "{font.family.boogaloo}",
+      "$description": "Schrift für Überschriften. ux: Boogaloo, business: Inter (Gewicht über fw-display-*).",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "{font.family.boogaloo}",
+            "business": "{font.family.inter}"
+          }
+        }
+      }
+    },
+    "font-sans": {
+      "$type": "fontFamily",
+      "$value": "{font.family.inter}",
+      "$description": "Schrift für alles andere."
+    }
+  },
+  "space": {
+    "space-1": {
+      "$type": "dimension",
+      "$value": "{dimension.4}",
+      "$description": "Abstand Icon zu Text in Badges."
+    },
+    "space-2": {
+      "$type": "dimension",
+      "$value": "{dimension.8}",
+      "$description": "Abstand zwischen Chips und Karten in Listen."
+    },
+    "space-3": {
+      "$type": "dimension",
+      "$value": "{dimension.12}",
+      "$description": "Abstand zwischen Buttons."
+    },
+    "space-4": {
+      "$type": "dimension",
+      "$value": "{dimension.16}",
+      "$description": "Seitenrand mobil; Innenabstand kleiner Karten."
+    },
+    "space-5": {
+      "$type": "dimension",
+      "$value": "{dimension.20}",
+      "$description": "Abstand zwischen Spalten und Karten im Raster."
+    },
+    "space-6": {
+      "$type": "dimension",
+      "$value": "{dimension.24}",
+      "$description": "Innenabstand von Spalten und Themenkarten."
+    },
+    "space-8": {
+      "$type": "dimension",
+      "$value": "{dimension.32}",
+      "$description": "Innenabstand des Ergebnisbereichs (Desktop)."
+    },
+    "space-10": {
+      "$type": "dimension",
+      "$value": "{dimension.40}",
+      "$description": "Seitenrand Desktop; Abstand zwischen Abschnitten."
+    },
+    "space-16": {
+      "$type": "dimension",
+      "$value": "{dimension.64}",
+      "$description": "Abstand über der Seitenüberschrift (Desktop)."
+    }
+  },
+  "radius": {
+    "radius-xs": {
+      "$type": "dimension",
+      "$value": "{dimension.4}",
+      "$description": "NEU. Kleine Markierungen im Text (früher fest 4px).",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "{dimension.4}",
+            "business": "{dimension.2}"
+          }
+        }
+      }
+    },
+    "radius-s": {
+      "$type": "dimension",
+      "$value": "{dimension.8}",
+      "$description": "Segment-Schalter innen, kleine Felder.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "{dimension.8}",
+            "business": "{dimension.4}"
+          }
+        }
+      }
+    },
+    "radius-m": {
+      "$type": "dimension",
+      "$value": "{dimension.12}",
+      "$description": "Buttons, Eingabefelder, Auswahlkarten.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "{dimension.12}",
+            "business": "{dimension.6}"
+          }
+        }
+      }
+    },
+    "radius-l": {
+      "$type": "dimension",
+      "$value": "{dimension.16}",
+      "$description": "Spalten, Themenkarten, Kettenglieder.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "{dimension.16}",
+            "business": "{dimension.8}"
+          }
+        }
+      }
+    },
+    "radius-xl": {
+      "$type": "dimension",
+      "$value": "{dimension.24}",
+      "$description": "Große Flächen: Ergebnisbereich, Abschnitte mit Folienfarbe.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "{dimension.24}",
+            "business": "{dimension.12}"
+          }
+        }
+      }
+    },
+    "radius-pill": {
+      "$type": "dimension",
+      "$value": "{dimension.999}",
+      "$description": "Chips und Badges."
+    },
+    "radius-round": {
+      "$type": "dimension",
+      "$value": "50%",
+      "$description": "NEU. Kreise: Radio, Info-Button, Nummern."
+    }
+  },
+  "size": {
+    "contour-width": {
+      "$type": "dimension",
+      "$value": "{dimension.3}",
+      "$description": "Dicke der Kontur an Karten, Spalten, Bändern und Bildrahmen. business: 1px.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "{dimension.3}",
+            "business": "{dimension.1}"
+          }
+        }
+      }
+    },
+    "border-width-control": {
+      "$type": "dimension",
+      "$value": "{dimension.2}",
+      "$description": "NEU. Rahmen von Buttons, Chips, Feldern, Auswahlkarten (früher fest 2px).",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "{dimension.2}",
+            "business": "{dimension.1}"
+          }
+        }
+      }
+    },
+    "border-width-thin": {
+      "$type": "dimension",
+      "$value": "1.5px",
+      "$description": "NEU. Dünne Rahmen: Schritte, Leerzustände (früher fest 1.5px).",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "1.5px",
+            "business": "{dimension.1}"
+          }
+        }
+      }
+    },
+    "border-width-hairline": {
+      "$type": "dimension",
+      "$value": "{dimension.1}",
+      "$description": "NEU. Haarlinie: Trennlinien, Badge-Rand (früher fest 1px)."
+    },
+    "border-width-highlight": {
+      "$type": "dimension",
+      "$value": "{dimension.2}",
+      "$description": "NEU. Innenkontur hervorgehobener Etiketten (früher fest 2px).",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "{dimension.2}",
+            "business": "{dimension.1}"
+          }
+        }
+      }
+    },
+    "focus-width": {
+      "$type": "dimension",
+      "$value": "{dimension.3}",
+      "$description": "NEU. Breite des Fokusrings (früher fest 3px)."
+    },
+    "focus-offset": {
+      "$type": "dimension",
+      "$value": "{dimension.3}",
+      "$description": "NEU. Abstand des Fokusrings (früher fest 3px)."
+    },
+    "pop-offset": {
+      "$type": "dimension",
+      "$value": "{dimension.5}",
+      "$description": "Versatz des harten Schattens (x und y). business: 0.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "{dimension.5}",
+            "business": "{dimension.0}"
+          }
+        }
+      }
+    },
+    "touch-min": {
+      "$type": "dimension",
+      "$value": "{dimension.44}",
+      "$description": "Mindesthöhe und -breite von Bedienelementen auf Touch-Geräten."
+    },
+    "content-max": {
+      "$type": "dimension",
+      "$value": "{dimension.1200}",
+      "$description": "Maximale Inhaltsbreite."
+    },
+    "breakpoint-mobile": {
+      "$type": "dimension",
+      "$value": "{dimension.760}",
+      "$description": "Darunter: einspaltig, Mobile-Schriftgrößen."
+    }
+  },
+  "shadow": {
+    "shadow-control": {
+      "$type": "shadow",
+      "$value": "3px 3px 0",
+      "$description": "NEU. Schatten von Buttons, Schaltern, Feldern (ohne Farbe; Farbe kommt aus dem Kontext). Früher fest 3px 3px 0.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "3px 3px 0",
+            "business": "0 0 0"
+          }
+        }
+      }
+    },
+    "shadow-control-hover": {
+      "$type": "shadow",
+      "$value": "4px 4px 0",
+      "$description": "NEU. Schatten beim Hover (früher 4px 4px 0).",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "4px 4px 0",
+            "business": "0 0 0"
+          }
+        }
+      }
+    },
+    "shadow-control-active": {
+      "$type": "shadow",
+      "$value": "1px 1px 0",
+      "$description": "NEU. Schatten beim Drücken (früher 1px 1px 0).",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "1px 1px 0",
+            "business": "0 0 0"
+          }
+        }
+      }
+    },
+    "shadow-control-lg": {
+      "$type": "shadow",
+      "$value": "5px 5px 0",
+      "$description": "NEU. Schatten großer Buttons (pop-offset).",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "5px 5px 0",
+            "business": "0 0 0"
+          }
+        }
+      }
+    },
+    "shadow-card": {
+      "$type": "shadow",
+      "$value": "5px 5px 0",
+      "$description": "NEU. Schatten von Karten, Spalten und Ergebnis (pop-offset).",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "5px 5px 0",
+            "business": "0 1px 3px"
+          }
+        }
+      }
+    },
+    "shadow-card-hover": {
+      "$type": "shadow",
+      "$value": "8px 8px 0",
+      "$description": "NEU. Schatten großer Karten beim Hover (früher 8px 8px 0).",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "8px 8px 0",
+            "business": "0 6px 16px"
+          }
+        }
+      }
+    },
+    "shadow-selected": {
+      "$type": "shadow",
+      "$value": "3px 3px 0",
+      "$description": "NEU. Schatten gewählter Auswahlkarten und gefüllter Kettenglieder.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "3px 3px 0",
+            "business": "0 0 0"
+          }
+        }
+      }
+    },
+    "shadow-tip": {
+      "$type": "shadow",
+      "$value": "4px 4px 0",
+      "$description": "NEU. Schatten des Tooltips (früher 4px 4px 0).",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "4px 4px 0",
+            "business": "0 6px 16px"
+          }
+        }
+      }
+    },
+    "shadow-figure": {
+      "$type": "shadow",
+      "$value": "10px 10px 0",
+      "$description": "NEU. Schatten des Titelbilds (früher 10px 10px 0).",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "10px 10px 0",
+            "business": "0 0 0"
+          }
+        }
+      }
+    },
+    "shadow-figure-mobile": {
+      "$type": "shadow",
+      "$value": "6px 6px 0",
+      "$description": "NEU. Schatten des Titelbilds mobil (früher 6px 6px 0).",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "6px 6px 0",
+            "business": "0 0 0"
+          }
+        }
+      }
+    }
+  },
+  "effect": {
+    "hover-lift": {
+      "$type": "dimension",
+      "$value": "-1px",
+      "$description": "NEU. Anheben von Buttons beim Hover (x und y). business: 0.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "-1px",
+            "business": "0px"
+          }
+        }
+      }
+    },
+    "hover-lift-card": {
+      "$type": "dimension",
+      "$value": "-3px",
+      "$description": "NEU. Anheben großer Karten beim Hover. business: 0.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "-3px",
+            "business": "0px"
+          }
+        }
+      }
+    },
+    "press-shift": {
+      "$type": "dimension",
+      "$value": "2px",
+      "$description": "NEU. Absinken beim Drücken. business: 0.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "2px",
+            "business": "0px"
+          }
+        }
+      }
+    },
+    "band-pattern": {
+      "$type": "string",
+      "$value": "radial-gradient({palette.alpha.dot} 1.5px, transparent 1.7px)",
+      "$description": "NEU. Rasterpunkte der Bänder. business: none.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "radial-gradient({palette.alpha.dot} 1.5px, transparent 1.7px)",
+            "business": "none"
+          }
+        }
+      }
+    },
+    "band-pattern-size": {
+      "$type": "dimension",
+      "$value": "11px 11px",
+      "$description": "NEU. Abstand der Rasterpunkte."
+    },
+    "hero-rays": {
+      "$type": "string",
+      "$value": "repeating-conic-gradient(at 30%, {palette.alpha.ray} 0deg 5deg, transparent 5deg 14deg)",
+      "$description": "NEU. Strahlen hinter dem Titelbild. business: none.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "repeating-conic-gradient(at 30%, {palette.alpha.ray} 0deg 5deg, transparent 5deg 14deg)",
+            "business": "none"
+          }
+        }
+      }
+    },
+    "show-illustration": {
+      "$type": "string",
+      "$value": "block",
+      "$description": "NEU. Sichtbarkeit von Bildern und Illustrationen (Cover, Titelbild). business: none.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "block",
+            "business": "none"
+          }
+        }
+      }
+    },
+    "tilt-figure": {
+      "$type": "string",
+      "$value": "-1.2deg",
+      "$description": "NEU. Schieflage von Bildrahmen. business: 0deg.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "-1.2deg",
+            "business": "0deg"
+          }
+        }
+      }
+    },
+    "tilt-teaser": {
+      "$type": "string",
+      "$value": "0.8deg",
+      "$description": "NEU. Schieflage von Teaser-Rahmen. business: 0deg.",
+      "$extensions": {
+        "com.roi-of-ux": {
+          "modes": {
+            "ux": "0.8deg",
+            "business": "0deg"
+          }
+        }
+      }
+    }
+  }
+}
