@@ -1,0 +1,16 @@
+<!-- @dsCard group="Auswahl" height=110 -->
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"><title>Vorschau</title></head>
+<body>
+<div id="root" class="rx-row"></div>
+<script>
+  var R = window.RoiOfUx, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h(R.Chip, { selected: true }, 'Mehr Weißraum'),
+    h(R.Chip, null, 'Formular kürzen'),
+    h(R.Chip, { kpiType: 'both', info: 'Misst, wie leicht Kunden eine Aufgabe erledigen konnten, per Kurzumfrage auf einer Skala von 1 bis 7.' }, 'Customer Effort Score')
+  ));
+</script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+{
+  "v": 3,
+  "layout": "files",
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-10-30T10:45:00Z"
+  },
+  "title": "ROI of UX",
+  "namespace": "RoiOfUx",
+  "libraries": [
+    {
+      "name": "react",
+      "version": "18"
+    },
+    {
+      "name": "react-dom",
+      "version": "18"
+    }
+  ],
+  "sections": {},
+  "groups": [
+    "Logos",
+    "Bilder"
+  ],
+  "assetGroups": {
+    "Logos": {
+      "name": "Logos",
+      "tile": "m",
+      "order": [
+        "roi-of-ux-mark.svg",
+        "roi-of-ux-mark-dark.svg"
+      ],
+      "files": {
+        "roi-of-ux-mark.svg": {
+          "name": "roi-of-ux-mark.svg",
+          "blob": "f76d355e180ba9b6e510a20733a0b1b7",
+          "size": 397,
+          "type": "image/svg+xml"
+        },
+        "roi-of-ux-mark-dark.svg": {
+          "name": "roi-of-ux-mark-dark.svg",
+          "blob": "b96ecef95bd827b0c9d4e8a2dd42ca11",
+          "size": 397,
+          "type": "image/svg+xml"
+        }
+      }
+    },
+    "Bilder": {
+      "name": "Bilder",
+      "tile": "l",
+      "order": [
+        "roi-of-ux-titel-1500.webp"
+      ],
+      "files": {
+        "roi-of-ux-titel-1500.webp": {
+          "name": "roi-of-ux-titel-1500.webp",
+          "blob": "4387d6a74acacb79eef964f6a9c1c7d1",
+          "size": 350078,
+          "type": "image/webp"
+        }
+      }
+    }
+  },
+  "blobs": {},
+  "docs": {
+    "sections": []
+  },
+  "lastChange": {
+    "by": "Claude",
+    "at": "2026-10-30T16:30:00Z",
+    "via": "Claude Code",
+    "note": "Hervorhebung auf Gelb als fette Unterstreichung statt weißer Kästen; Nebenaktionen als Secondary-Button."
+  }
+}

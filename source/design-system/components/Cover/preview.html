@@ -1,0 +1,50 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>ROI of UX</title>
+<style>
+  html, body { margin:0; height:100%; }
+  body { background:var(--surface); color:var(--ink); font-family:var(--font-sans); overflow:hidden; }
+  .cover { position:relative; height:288px; overflow:hidden; }
+  .art { position:absolute; top:0; left:480px; width:480px; height:288px; overflow:hidden; }
+  .art svg { display:block; width:480px; height:288px; }
+  .yellow { fill:var(--yellow); }
+  .blue { fill:var(--blue); }
+  .red { fill:var(--red); }
+  .tint { fill:var(--yellow-soft); }
+  .cut { fill:var(--surface); }
+  .words { position:absolute; left:var(--space-8); right:var(--space-8); bottom:var(--space-8); max-width:440px; }
+  .name { margin:0; font-family:var(--font-display); font-weight:400; font-size:80px; line-height:.95; color:var(--ink); }
+  .tag { margin:var(--space-2) 0 0 2px; font-size:14px; line-height:20px; color:var(--ink-muted); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 288" width="480" height="288">
+<!--
+  blocks      yellow 176×248 bled off the top (deine Welt, größter Block) · blue 256×184 bled off the right (Management) · red 96×48 bled off the top (Handeln, sparsam) · yellow-soft 144×48 tint top-right — ≈ 40% of 960×288
+  arrangement one tall yellow slab, the blue block stepping down beside it, bottoms on one line at y 232 (space-16 − space-2 above the edge); red and the tint as satellites on the top edge
+  pattern     the chain motif from the logo („a literal motif“): three discs cut out in surface, joined by red bars — two discs on yellow, one on blue, the bridge bar crossing the gap
+  scales      gutter space-4; disc r 20 (radius-l + space-1); bar height 6, rx 3; block corners radius-l
+-->
+<rect class="yellow" x="16" y="-16" width="176" height="248" rx="16"/>
+<rect class="red" x="208" y="-16" width="96" height="48" rx="16"/>
+<rect class="tint" x="320" y="-16" width="176" height="48" rx="16"/>
+<rect class="blue" x="208" y="48" width="288" height="184" rx="16"/>
+<rect class="red" x="80" y="173" width="32" height="6" rx="3"/>
+<rect class="red" x="160" y="173" width="80" height="6" rx="3"/>
+<circle class="cut" cx="60" cy="176" r="20"/>
+<circle class="cut" cx="140" cy="176" r="20"/>
+<circle class="cut" cx="264" cy="176" r="20"/>
+</svg>
+</div>
+<div class="words">
+<h1 class="name">ROI of UX</h1>
+<p class="tag">Design-Wirkung in der Sprache des Managements.</p>
+</div>
+</div>
+</body>
+</html>

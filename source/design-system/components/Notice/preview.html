@@ -1,0 +1,14 @@
+<!-- @dsCard group="Status" height=96 -->
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"><title>Vorschau</title></head>
+<body>
+<div id="root" class="rx-row"></div>
+<script>
+  var R = window.RoiOfUx, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment, null,
+    h(R.Notice, { title: 'Formuliere ‚trägt dazu bei‘ statt ‚führt zu‘.', role: 'note' })
+  ));
+</script>
+</body>
+</html>

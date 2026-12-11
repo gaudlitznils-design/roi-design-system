@@ -1,0 +1,110 @@
+/* ROI of UX – Bausteine im Pop-Art-Stil. Alle Werte kommen aus tokens.css. */
+body { margin: 0; font-family: var(--font-sans); font-size: 16px; line-height: 1.5; background: var(--surface); color: var(--ink); }
+/* Kontur, Schatten und Fokus folgen dem Theme; auf Bändern übernimmt die Fläche. */
+:root, [data-theme] { --line-c: var(--contour); --pop-c: var(--contour); --focus-c: var(--focus-ring); }
+.rx-row { display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: center; padding: var(--space-5); }
+.rx-col { display: flex; flex-direction: column; gap: var(--space-2); padding: var(--space-5); max-width: 440px; }
+.rx-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--space-6); padding: var(--space-5); }
+.rx-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+:focus-visible { outline: 3px solid var(--focus-c); outline-offset: 3px; }
+
+/* Button: primary = red (höchstens einmal pro Ansicht), secondary = neutral. Kontur + harter Schatten. */
+.rx-btn { font: inherit; font-size: 15px; font-weight: 700; min-height: var(--touch-min); padding: 0 18px; display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
+  border-radius: var(--radius-m); border: 2px solid var(--line-c); box-shadow: 3px 3px 0 var(--pop-c); cursor: pointer; text-decoration: none; transition: transform .08s, box-shadow .08s; }
+.rx-btn-lg { min-height: 52px; padding: 0 24px; font-size: 16px; box-shadow: var(--pop-offset) var(--pop-offset) 0 var(--pop-c); }
+.rx-btn-primary { background: var(--red); color: var(--on-red); }
+.rx-btn-primary:hover { background: var(--red-hover); }
+.rx-btn-secondary { background: var(--surface-raised); color: var(--ink); }
+.rx-btn-secondary:hover { background: var(--yellow); color: var(--on-yellow); }
+.rx-btn:hover { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--pop-c); }
+.rx-btn:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--pop-c); }
+.rx-btn:disabled { background: var(--surface-sunk); border-color: var(--line-strong); color: var(--ink-muted); box-shadow: none; transform: none; cursor: not-allowed; }
+
+.rx-link { color: var(--link); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
+.rx-link:hover { color: var(--red-hover); text-decoration-thickness: 2.5px; }
+
+/* Chip: neutral, damit er nicht mit dem roten Haupt-Button konkurriert. */
+.rx-chip { font: inherit; font-size: 15px; font-weight: 600; min-height: var(--touch-min); padding: 0 16px; display: inline-flex; align-items: center; gap: var(--space-2);
+  border-radius: var(--radius-pill); border: 2px solid var(--line-c); background: var(--surface-raised); color: var(--ink); cursor: pointer; }
+.rx-chip:hover { background: var(--surface-sunk); }
+.rx-chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--on-ink); }
+.rx-chip-item { position: relative; display: inline-flex; align-items: center; gap: 2px; }
+
+/* SelectCard: neutral; KPI-Karten mit Info-Icon vor dem Radio. */
+.rx-card-item { position: relative; display: block; }
+.rx-card { font: inherit; width: 100%; min-height: 60px; padding: 14px 16px; text-align: left; display: flex; align-items: center; justify-content: space-between; gap: var(--space-3);
+  border-radius: var(--radius-m); border: 2px solid var(--line-strong); background: var(--surface-raised); color: var(--ink); cursor: pointer; }
+.rx-card:hover { border-color: var(--ink); }
+.rx-card[aria-pressed="true"] { background: var(--surface-sunk); border-color: var(--ink); box-shadow: 3px 3px 0 var(--pop-c); }
+.rx-card-item.has-info .rx-card { padding-right: 96px; }
+.rx-card-item.has-info .rx-radio { position: absolute; right: 14px; }
+.rx-card-item.has-info > .rx-infotip { position: absolute; right: 46px; top: 50%; translate: 0 -50%; }
+.rx-card-item .rx-tip { left: auto; right: 0; }
+.rx-card-label { display: block; font-size: 16px; font-weight: 600; }
+.rx-card-meta { display: flex; gap: 6px; align-items: center; margin-top: 4px; font-size: 13px; color: var(--ink-muted); }
+.rx-radio { flex: none; width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--line-strong); display: flex; align-items: center; justify-content: center; color: var(--on-ink); }
+.rx-card[aria-pressed="true"] .rx-radio { border-color: var(--ink); background: var(--ink); }
+
+/* Badge */
+.rx-badge { flex: none; white-space: nowrap; display: inline-flex; align-items: center; gap: 6px; min-height: 26px; padding: 0 10px; border-radius: var(--radius-pill); font-size: 12px; font-weight: 700; letter-spacing: .02em; }
+.rx-badge-dot::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+.rx-badge-neutral { background: var(--surface-sunk); color: var(--ink-muted); box-shadow: inset 0 0 0 1px var(--line); }
+.rx-badge-ok { background: var(--ok-soft); color: var(--ok); }
+.rx-badge-caution { background: var(--caution-soft); color: var(--caution); }
+.rx-badge-highlight { background: var(--yellow); color: var(--on-yellow); box-shadow: inset 0 0 0 2px var(--line-c); }
+.rx-badge-info { background: var(--blue); color: var(--on-blue); }
+
+/* KPI-Icons und Info-Tooltip (blau = Wissen und Information) */
+.rx-kpi-icons { display: inline-flex; gap: 2px; color: var(--blue); flex: none; }
+.rx-infotip { position: relative; display: inline-flex; }
+.rx-infotip:has([aria-expanded="true"]) { z-index: 30; }
+.rx-info-btn { width: 36px; height: 36px; padding: 0; display: inline-flex; align-items: center; justify-content: center; border: 0; border-radius: 50%; background: transparent; color: var(--blue); cursor: pointer; }
+.rx-info-btn:hover, .rx-info-btn[aria-expanded="true"] { background: var(--blue); color: var(--on-blue); }
+@media (pointer: coarse) { .rx-info-btn { width: var(--touch-min); height: var(--touch-min); } }
+.rx-tip { position: absolute; z-index: 20; top: calc(100% + 6px); left: 0; width: 280px; max-width: calc(100vw - 24px); padding: 12px 14px; border-radius: var(--radius-m);
+  background: var(--blue); color: var(--on-blue); border: 2px solid var(--on-yellow); box-shadow: 4px 4px 0 var(--on-yellow); font-size: 14px; line-height: 1.45; }
+.rx-tip strong { display: block; margin-bottom: 2px; }
+.rx-tip[hidden] { display: none; }
+
+/* Chain: gewählte Glieder gelb hervorgehoben */
+.rx-chain { list-style: none; margin: 0; padding: var(--space-5); display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); }
+.rx-chain li { display: flex; align-items: center; gap: var(--space-3); }
+.rx-chain .rx-arrow { flex: none; color: var(--ink-muted); }
+.rx-chain-v, .rx-chain-v li { flex-direction: column; align-items: stretch; }
+.rx-chain-v .rx-arrow { align-self: center; transform: rotate(90deg); }
+.rx-tok { min-width: 160px; padding: 10px 16px; display: flex; flex-direction: column; gap: 2px; border-radius: var(--radius-l); border: 2px dashed var(--line-strong); }
+.rx-tok-kind { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-muted); }
+.rx-tok-label { font-size: 17px; font-weight: 600; color: var(--ink-muted); }
+.rx-tok-filled { border: 2px solid var(--line-c); background: var(--yellow); box-shadow: 3px 3px 0 var(--pop-c); }
+.rx-tok-filled .rx-tok-kind, .rx-tok-filled .rx-tok-label { color: var(--on-yellow); }
+
+/* Notice: Vorsicht-Hinweis, immer mit Info-Symbol. */
+.rx-notice { display: flex; align-items: center; gap: var(--space-3); padding: 14px 16px; border-radius: var(--radius-m); background: var(--caution-soft); color: var(--caution); max-width: 520px; }
+.rx-notice p { margin: 0; }
+.rx-notice .rx-info { flex: none; }
+.rx-notice-title { font-size: 15px; font-weight: 600; }
+
+/* TopicCard: weiße Comic-Karte; Hover hebt an. */
+.rx-topic { display: flex; flex-direction: column; gap: 10px; padding: var(--space-6); border-radius: var(--radius-l); color: var(--ink); text-decoration: none; background: var(--surface-raised);
+  border: var(--contour-width) solid var(--line-c); box-shadow: var(--pop-offset) var(--pop-offset) 0 var(--pop-c); transition: transform .1s, box-shadow .1s; }
+.rx-topic:hover { transform: translate(-3px, -3px); box-shadow: 8px 8px 0 var(--pop-c); }
+.rx-topic-title { font-family: var(--font-display); font-size: 26px; line-height: 1.15; }
+.rx-topic-text { font-size: 15px; color: var(--ink-muted); }
+.rx-topic-foot { margin-top: auto; display: flex; justify-content: space-between; align-items: center; color: var(--link); }
+
+/* Band: vollflächig Gelb oder Blau mit Rasterpunkten; alles darin nimmt die Schriftfarbe der Fläche an. */
+.rx-band { position: relative; overflow: hidden; padding: var(--space-8) var(--space-6); display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-3); }
+.rx-band::before { content: ""; position: absolute; inset: 0; pointer-events: none; background-image: radial-gradient(rgb(0 0 0 / .17) 1.5px, transparent 1.7px); background-size: 11px 11px;
+  -webkit-mask-image: linear-gradient(100deg, transparent 30%, #000 80%); mask-image: linear-gradient(100deg, transparent 30%, #000 80%); }
+.rx-band > * { position: relative; }
+.rx-band-yellow { background: var(--yellow); color: var(--on-yellow); --line-c: var(--on-yellow); --pop-c: var(--on-yellow); --focus-c: var(--on-yellow); }
+.rx-band-blue { background: var(--blue); color: var(--on-blue); --line-c: var(--on-blue); --pop-c: var(--on-yellow); --focus-c: var(--on-blue); }
+.rx-band-title { margin: 0; font-family: var(--font-display); font-weight: 400; font-size: 40px; line-height: 1.05; }
+.rx-band-text { margin: 0; font-size: 18px; }
+
+/* Mit Maus (feiner Zeiger) dürfen dichte Listen auf 36px schrumpfen; Touch bleibt bei touch-min. */
+@media (pointer: fine) {
+  .rx-chip { min-height: 36px; padding: 0 12px; font-size: 14px; }
+  .rx-card { min-height: 48px; padding: 10px 14px; }
+}
+@media (prefers-reduced-motion: reduce) { .rx-btn, .rx-topic { transition: none; } .rx-topic:hover { transform: none; } }
